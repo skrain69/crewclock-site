@@ -3,54 +3,160 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CrewClock – Privacy policy</title>
+<meta name="theme-color" content="#2e1170">
+<title>Privacy</title>
 <link rel="icon" href="logo.png">
 <style>
-  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-         color: #1b1b2f; background: #f6f6fb; line-height: 1.6; }
-  main { max-width: 720px; margin: 0 auto; padding: 48px 24px; }
-  h1 { color: #3730E8; }
-  h2 { margin-top: 28px; }
-  a { color: #3730E8; }
+  /* Same colours as the home page (taken from the logo). */
+  :root {
+    --night: #1a0b3d; --deep: #2e1170; --violet: #8b3ff0;
+    --orchid: #b06cf5; --lilac: #e2c6fb; --mist: #f5ecff;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; color: #fff; font-size: 18px; line-height: 1.6;
+    font-family: Nunito, ui-rounded, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background-color: var(--night);
+    background-image:
+      radial-gradient(60% 35% at 50% 0%, rgb(176 108 245 / 0.5), transparent 70%),
+      radial-gradient(70% 50% at 100% 100%, rgb(139 63 240 / 0.35), transparent 70%),
+      linear-gradient(180deg, var(--deep) 0%, var(--night) 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 28px 18px 48px; }
+
+  .back {
+    display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 18px;
+    border-radius: 999px; color: #fff; font-weight: 800; text-decoration: none;
+    background: rgb(255 255 255 / 0.08); box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.18);
+  }
+  .back:hover, .back:focus-visible { background: rgb(255 255 255 / 0.16); }
+
+  header { text-align: center; margin: 28px 0 24px; }
+  header img { width: 88px; height: 88px; filter: drop-shadow(0 10px 24px rgb(139 63 240 / 0.6)); }
+  h1 { margin: 12px 0 4px; font-size: 40px; line-height: 1.15; font-weight: 900; }
+  .updated { margin: 0; color: var(--lilac); opacity: 0.85; }
+
+  /* "In short" box: the four things most people want to know. */
+  .short {
+    margin: 0 0 20px; padding: 20px; border-radius: 24px;
+    background: linear-gradient(135deg, rgb(139 63 240 / 0.45), rgb(176 108 245 / 0.25));
+    box-shadow: inset 0 0 0 2px rgb(226 198 251 / 0.35);
+  }
+  .short h2 { margin: 0 0 10px; font-size: 22px; }
+  .short ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+  .short li { display: flex; gap: 12px; align-items: flex-start; font-weight: 700; }
+  .tick {
+    flex: none; width: 28px; height: 28px; border-radius: 50%; margin-top: 1px;
+    display: grid; place-items: center; background: #fff; color: var(--deep); font-weight: 900;
+  }
+
+  section {
+    margin: 0 0 14px; padding: 20px; border-radius: 24px;
+    background: rgb(255 255 255 / 0.07); box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.14);
+  }
+  section h2 { display: flex; align-items: center; gap: 12px; margin: 0 0 8px; font-size: 22px; line-height: 1.3; }
+  .icon {
+    flex: none; width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center;
+    background: linear-gradient(135deg, var(--violet), var(--orchid)); font-size: 22px;
+  }
+  section p, section ul { margin: 8px 0 0; color: var(--mist); }
+  section ul { padding-left: 22px; }
+  section li + li { margin-top: 8px; }
+  strong { color: #fff; }
+
+  .mail {
+    display: inline-flex; align-items: center; min-height: 52px; margin-top: 12px; padding: 0 22px;
+    border-radius: 999px; background: #fff; color: var(--deep); font-weight: 900;
+    text-decoration: none; overflow-wrap: anywhere;
+  }
+  .mail:hover, .mail:focus-visible { background: var(--mist); }
+
+  footer { margin-top: 28px; text-align: center; }
+
+  @media (min-width: 640px) {
+    main { padding-top: 40px; }
+    h1 { font-size: 48px; }
+    .short, section { padding: 24px 28px; }
+  }
 </style>
 </head>
 <body>
 <main>
-  <h1>Privacy policy</h1>
-  <p>Last updated: 6 December 2026</p>
+  <a class="back" href="./">&larr; Back</a>
 
-  <p>CrewClock is a private, invite-only app used internally by one work crew to see who is
-  on leave or in training. This page explains what the app keeps and why.</p>
+  <header>
+    <img src="logo-mark.png" alt="">
+    <h1>Privacy</h1>
+    <p class="updated">Last updated: 6 December 2026</p>
+  </header>
 
-  <h2>What we collect</h2>
-  <ul>
-    <li><strong>From your Google account</strong> (if you sign in with Google): your name and
-    email address. Nothing else: no contacts, files, calendar or other Google data.</li>
-    <li><strong>What you enter in the app:</strong> your name, two-letter wire sign, optional
-    position, optional profile photo, optional weekly shift pattern, and the leave and training
-    dates you log, with any note you add.</li>
-  </ul>
+  <div class="short">
+    <h2>In short</h2>
+    <ul>
+      <li><span class="tick">&#10003;</span>Only your crew can see your leave and training days.</li>
+      <li><span class="tick">&#10003;</span>Your notes are seen by you only.</li>
+      <li><span class="tick">&#10003;</span>We never sell your data or show ads.</li>
+      <li><span class="tick">&#10003;</span>You can ask for your data to be deleted at any time.</li>
+    </ul>
+  </div>
 
-  <h2>How it is used</h2>
-  <p>Only to run the app: to sign you in and to show your crew who is out on which dates.
-  Members of your crew see your wire sign, name, photo, shift pattern, position (if you choose
-  to show it) and the dates and type of your leave or training. Notes you add are visible
-  only to you.</p>
-  <p>We do not sell your data, show ads, or share it with anyone outside your crew.</p>
+  <section>
+    <h2><span class="icon" aria-hidden="true">&#128101;</span>Who this is for</h2>
+    <p>This is a private, invite-only app used by one work crew to see who is on leave or
+    in training. This page explains what it keeps and why.</p>
+  </section>
 
-  <h2>Where it is stored</h2>
-  <p>Data is stored with Supabase, our database and sign-in provider, on servers in Japan.
-  Connections are encrypted.</p>
+  <section>
+    <h2><span class="icon" aria-hidden="true">&#128203;</span>What we keep</h2>
+    <ul>
+      <li><strong>From Google</strong> (if you sign in with Google): your name and email
+      address. Nothing else: no contacts, files, calendar or other Google data.</li>
+      <li><strong>What you type in:</strong> your name, two-letter wire sign, position
+      (optional), profile photo (optional), weekly shifts (optional), and the leave and
+      training days you log, with any note you add.</li>
+    </ul>
+  </section>
 
-  <h2>Keeping and deleting your data</h2>
-  <p>Your data stays while you use the app. You can change your details or remove your own
-  leave and training entries at any time in the app. To have your account and data deleted,
-  ask the crew member who invited you, and it will be removed.</p>
+  <section>
+    <h2><span class="icon" aria-hidden="true">&#128065;</span>Who sees what</h2>
+    <p>Your crew sees your wire sign, name, photo, shifts, position (if you choose to show it),
+    and the dates and type of your leave or training.</p>
+    <p><strong>Notes you add are seen by you only.</strong></p>
+    <p>Your details are used only to sign you in and to show your crew who is out.
+    We do not sell your data, show ads, or share it with anyone outside your crew.</p>
+  </section>
 
-  <h2>Changes</h2>
-  <p>If this policy changes, the date at the top will change.</p>
+  <section>
+    <h2><span class="icon" aria-hidden="true">&#128274;</span>Where it is kept</h2>
+    <p>Your data is kept by Supabase, our database and sign-in service, on servers in Japan.
+    Everything sent between your phone and the server is encrypted.</p>
+  </section>
 
-  <p><a href="index.html">Back to home</a></p>
+  <section>
+    <h2><span class="icon" aria-hidden="true">&#128465;</span>Changing or deleting it</h2>
+    <p>Your data stays while you use the app. You can change your details, or remove your own
+    leave and training days, at any time in the app.</p>
+    <p>To have your account and all your data deleted, ask the crew member who invited you,
+    or email us at the address below, and it will be removed.</p>
+  </section>
+
+  <section class="contact">
+    <h2><span class="icon" aria-hidden="true">&#9993;</span>Questions?</h2>
+    <p>Email us about your data or this page:</p>
+    <a class="mail" href="mailto:frostytooth_69@yahoo.com">frostytooth_69@yahoo.com</a>
+  </section>
+
+  <section>
+    <h2><span class="icon" aria-hidden="true">&#128197;</span>Changes to this page</h2>
+    <p>If this page changes, the date at the top will change too.</p>
+  </section>
+
+  <footer>
+    <a class="back" href="./">&larr; Back to home</a>
+  </footer>
 </main>
 </body>
 </html>
