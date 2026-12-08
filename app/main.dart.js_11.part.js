@@ -1,10 +1,10 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-bwY(d){return new B.wr(d,null)},
-wr:function wr(d,e){this.e=d
+bxG(d){return new B.wD(d,null)},
+wD:function wD(d,e){this.e=d
 this.a=e},
-axD:function axD(d){this.a=d},
-axC:function axC(d,e,f){this.a=d
+ay1:function ay1(d){this.a=d},
+ay0:function ay0(d,e,f){this.a=d
 this.b=e
 this.c=f}},D,E
 A=c[0]
@@ -12,35 +12,35 @@ C=c[2]
 B=a.updateHolder(c[7],B)
 D=c[32]
 E=c[19]
-B.wr.prototype={
-Fg(d,e,f){return this.axG(d,e,f)},
-axG(d,e,f){var x=0,w=A.u(y.a),v,u,t
-var $async$Fg=A.p(function(g,h){if(g===1)return A.q(h,w)
-for(;;)switch(x){case 0:A.bx(d,C.aP,y.p).toString
-v=d.am(y.f).f
+B.wD.prototype={
+Fi(d,e,f){return this.axW(d,e,f)},
+axW(d,e,f){var x=0,w=A.u(y.a),v,u,t
+var $async$Fi=A.p(function(g,h){if(g===1)return A.q(h,w)
+for(;;)switch(x){case 0:A.bB(d,C.aP,y.p).toString
+v=d.an(y.f).f
 u=A.eZ(d)
 x=2
-return A.m(e.cc($.UZ().gl9(),y.e).hq(f.b),$async$Fg)
+return A.m(e.cb($.Ve().gkv(),y.e).hp(f.b),$async$Fi)
 case 2:t=f.c
-v.pV(A.tY(null,null,null,null,null,C.L,null,A.X(f.d===C.jd?"You joined "+t+".":"Request sent to "+t+".",null,null,null,null,null,null,null,null,null),null,C.eo,null,null,null,null,null,null,null,null,null,null))
-u.nm("/today")
+v.pY(A.u3(null,null,null,null,null,C.L,null,A.W(f.d===C.jl?"You joined "+t+".":"Request sent to "+t+".",null,null,null,null,null,null,null,null,null),null,C.ep,null,null,null,null,null,null,null,null,null,null))
+u.nn("/today")
 return A.r(null,w)}})
-return A.t($async$Fg,w)},
+return A.t($async$Fi,w)},
 d1(d,e){var x,w=null
-A.bx(d,C.aP,y.p).toString
-x=A.bx(d,C.a9,y.j)
+A.bB(d,C.aP,y.p).toString
+x=A.bB(d,C.ab,y.j)
 x.toString
-return new A.oR("Join an organization","Enter the 6-character code from a teammate.",new E.wp(this.e,new B.axC(this,d,e),w),A.dF(A.ew(A.X(x.gbt(),w,w,w,w,w,w,w,w,w),w,w,w,new B.axD(d),w,w),w,w),D.arQ,w)}}
+return new A.oW("Join an organization","Enter the 6-character code from a teammate.",new E.wB(this.e,new B.ay0(this,d,e),w),A.dz(A.en(A.W(x.gbt(),w,w,w,w,w,w,w,w,w),w,w,w,new B.ay1(d),w,w),w,w),D.asP,w)}}
 var z=a.updateTypes([])
-B.axD.prototype={
+B.ay1.prototype={
 $0(){return A.eZ(this.a).js("/today",null)},
 $S:0}
-B.axC.prototype={
-$1(d){return this.a.Fg(this.b,this.c,d)},
-$S:156};(function inheritance(){var x=a.inherit
-x(B.wr,A.mg)
-x(B.axD,A.hx)
-x(B.axC,A.fu)})()
-A.jm(b.typeUniverse,JSON.parse('{"wr":{"P":[],"d":[]}}'))
-var y={p:A.T("fP"),j:A.T("aj"),e:A.T("lE"),f:A.T("ow"),a:A.T("~")};(function constants(){D.arQ=new A.a8("join-screen",A.T("a8<f>"))})()};
-(a=>{a["B5iPNcAAhl9leYtv01XPwYG716k="]=a.current})($__dart_deferred_initializers__);
+B.ay0.prototype={
+$1(d){return this.a.Fi(this.b,this.c,d)},
+$S:147};(function inheritance(){var x=a.inherit
+x(B.wD,A.mh)
+x(B.ay1,A.hx)
+x(B.ay0,A.fv)})()
+A.jr(b.typeUniverse,JSON.parse('{"wD":{"Q":[],"d":[]}}'))
+var y={p:A.T("fP"),j:A.T("aj"),e:A.T("lF"),f:A.T("oB"),a:A.T("~")};(function constants(){D.asP=new A.a9("join-screen",A.T("a9<f>"))})()};
+(a=>{a["hBZxdkxbeR6PZy/n7ksP57+sqvw="]=a.current})($__dart_deferred_initializers__);

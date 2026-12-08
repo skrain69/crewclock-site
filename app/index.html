@@ -22,6 +22,23 @@
   <title>CrewClock</title>
   <link rel="manifest" href="manifest.json">
 
+  <script>
+    // Tells the app whether to show "Add to your Home Screen" help:
+    // 'safari' on an iPhone/iPad in Safari, 'other-app' inside Messenger,
+    // Facebook, Chrome and the like, 'none' everywhere else (including when
+    // it was opened from the Home Screen icon).
+    (function () {
+      var ua = navigator.userAgent;
+      var ios = /iphone|ipad|ipod/i.test(ua) ||
+        (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+      var standalone = navigator.standalone === true ||
+        (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches);
+      var safari = /Version\/[\d.]+.*Safari\//.test(ua) &&
+        !/CriOS|FxiOS|EdgiOS|OPiOS|DuckDuckGo|YaBrowser|GSA\/|FBAN|FBAV|FB_IAB|Instagram|Line\/|MicroMessenger|Twitter|LinkedInApp|Snapchat|TikTok|musical_ly|BytedanceWebview|Messenger/.test(ua);
+      window.crewclockInstall = !ios || standalone ? 'none' : safari ? 'safari' : 'other-app';
+    })();
+  </script>
+
   <style>
     html, body {
       margin: 0; height: 100%; background: #F4F5FB;
