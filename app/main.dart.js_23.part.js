@@ -1,19 +1,19 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,F,G,E,C={
-bx_(){return new C.wu(null)},
-wu:function wu(d){this.a=d},
-axv:function axv(){},
-axt:function axt(d){this.a=d},
-axu:function axu(d){this.a=d},
-axw:function axw(d,e,f){this.a=d
+byz(){return new C.wM(null)},
+wM:function wM(d){this.a=d},
+ay1:function ay1(){},
+ay_:function ay_(d){this.a=d},
+ay0:function ay0(d){this.a=d},
+ay2:function ay2(d,e,f){this.a=d
 this.b=e
 this.c=f},
-axx:function axx(d,e,f,g){var _=this
+ay3:function ay3(d,e,f,g){var _=this
 _.a=d
 _.b=e
 _.c=f
 _.d=g},
-axy:function axy(d,e,f,g){var _=this
+ay4:function ay4(d,e,f,g){var _=this
 _.a=d
 _.b=e
 _.c=f
@@ -25,114 +25,114 @@ G=c[30]
 E=c[17]
 C=a.updateHolder(c[13],C)
 D=c[31]
-C.wu.prototype={
-z1(d,e){return this.anh(d,e)},
-anh(d,e){var x=0,w=A.u(y.v),v
-var $async$z1=A.p(function(f,g){if(f===1)return A.q(g,w)
+C.wM.prototype={
+zf(d,e){return this.ao2(d,e)},
+ao2(d,e){var x=0,w=A.t(y.v),v
+var $async$zf=A.o(function(f,g){if(f===1)return A.p(g,w)
 for(;;)switch(x){case 0:v=d.ao(y.r).f
-A.bB(d,B.aR,y.F).toString
+A.bD(d,B.aS,y.F).toString
 x=2
-return A.m(A.vB(new A.p6(e)),$async$z1)
-case 2:v.pU(A.tZ(null,null,null,null,null,B.K,null,A.V("Copied",null,null,null,null,null,null,null,null,null),null,B.em,null,null,null,null,null,null,null,null,null,null))
-return A.r(null,w)}})
-return A.t($async$z1,w)},
-vW(d,e,f){return this.azB(d,e,f)},
-azB(d,e,f){var x=0,w=A.u(y.v),v,u=2,t=[],s,r,q,p
-var $async$vW=A.p(function(g,h){if(g===1){t.push(h)
+return A.m(A.vR(new A.pa(e)),$async$zf)
+case 2:v.q0(A.u9(null,null,null,null,null,B.K,null,A.U("Copied",null,null,null,null,null,null,null,null,null),null,B.en,null,null,null,null,null,null,null,null,null,null))
+return A.q(null,w)}})
+return A.r($async$zf,w)},
+w9(d,e,f){return this.aAu(d,e,f)},
+aAu(d,e,f){var x=0,w=A.t(y.v),v,u=2,t=[],s,r,q,p
+var $async$w9=A.o(function(g,h){if(g===1){t.push(h)
 x=u}for(;;)switch(x){case 0:x=3
-return A.m(A.v6(null,null,!0,null,new C.axv(),d,null,!0,y.e),$async$vW)
+return A.m(A.vm(null,null,!0,null,new C.ay1(),d,null,!0,y.e),$async$w9)
 case 3:if(h!==!0||d.e==null){x=1
 break}u=5
 x=8
-return A.m(e.c9($.jw(),y.y).aP1(f),$async$vW)
+return A.m(e.bT($.jz(),y.y).aPX(f),$async$w9)
 case 8:s=h
-e.fX(E.biu(f,$.bat()))
+e.h_(E.bjO(f,$.bbC()))
 x=d.e!=null?9:10
 break
 case 9:x=11
-return A.m(E.boK(d,s,null),$async$vW)
+return A.m(E.bq6(d,s,null),$async$w9)
 case 11:case 10:u=2
 x=7
 break
 case 5:u=4
 p=t.pop()
 r=A.X(p)
-if(d.e!=null)A.il(d,A.kc(d,r))
+if(d.e!=null)A.ir(d,A.ki(d,r))
 x=7
 break
 case 4:x=2
 break
-case 7:case 1:return A.r(v,w)
-case 2:return A.q(t.at(-1),w)}})
-return A.t($async$vW,w)},
-cY(d,e){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j=null,i="Invite people",h=A.bB(d,B.aR,y.F)
+case 7:case 1:return A.q(v,w)
+case 2:return A.p(t.at(-1),w)}})
+return A.r($async$w9,w)},
+cZ(d,e){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j=null,i="Invite people",h=A.bD(d,B.aS,y.F)
 h.toString
 x=A.B(d)
-w=e.b8($.va(),y.E)
-v=e.b8($.oL(),y.t)
-u=v instanceof A.lG
+w=e.b3($.vq(),y.E)
+v=e.b3($.oP(),y.t)
+u=v instanceof A.lK
 t=u?v.b.a:j
 s=u&&v.b.c
-if(t==null)r=A.wW(j,G.wJ,"Only Admins can see this.",i)
-else{u=$.bat()
-q=e.b8(E.biu(t.b,u),y.x)
-A:{p=q instanceof A.io
+if(t==null)r=A.xd(j,G.wT,"Only Admins can see this.",i)
+else{u=$.bbC()
+q=e.b3(E.bjO(t.b,u),y.x)
+A:{p=q instanceof A.hT
 o=j
 if(p){o=q.b.a
 n=o
 u=n==null}else u=!1
-if(u){h=A.wW(j,D.Yn,"No active invite code.",i)
+if(u){h=A.xd(j,D.YE,"No active invite code.",i)
 break A}u={}
 u.a=null
 if(p){u.a=o
-h=A.V("Share this code or link. Anyone who enters it joins your team right away.",j,j,j,j,j,j,j,j,j)
+h=A.U("Share this code or link. Anyone who enters it joins your team right away.",j,j,j,j,j,j,j,j,j)
 m=o==null?"":o
 l=x.ok.c
 k=y.u
-u=A.b([h,B.bz,A.bcJ(m,j,l==null?j:l.a7a(x.ax.b,B.T,8),B.aB),B.bz,new A.fZ("Copy code",new C.axw(u,this,d),B.dC,B.wH,!1,j),B.dE,new A.fZ("Copy link",new C.axx(u,this,d,w),B.fz,D.Ym,!1,j)],k)
+u=A.b([h,B.bz,A.bdY(m,j,l==null?j:l.a7C(x.ax.b,B.T,8),B.aB),B.bz,new A.h2("Copy code",new C.ay2(u,this,d),B.dD,B.wR,!1,j),B.dh,new A.h2("Copy link",new C.ay3(u,this,d,w),B.fz,D.YD,!1,j)],k)
 if(s){h=x.ax
 m=h.rx
-B.b.N(u,A.b([B.jJ,B.vK,B.bA,A.V("Code shared with the wrong person? Make a new one. The old code stops working right away.",j,j,j,j,j,A.by(j,j,m==null?h.k3:m,j,j,j,j,j,j,j,j,j,j,j,j,j,j,!0,j,j,j,j,j,j,j,j),j,j,j),B.dE,new A.fZ("Make a new code",new C.axy(this,d,e,t),B.fz,B.wM,!1,D.asr)],k))}h=A.yc(A.aK(u,B.af,j,B.i,B.n,0,B.t),B.bo)
-break A}if(q instanceof A.hq){h=A.wW(j,B.lo,A.l0(A.Gi(q.c.a),h),i)
+B.b.N(u,A.b([B.jM,B.vT,B.bA,A.U("Code shared with the wrong person? Make a new one. The old code stops working right away.",j,j,j,j,j,A.by(j,j,m==null?h.k3:m,j,j,j,j,j,j,j,j,j,j,j,j,j,j,!0,j,j,j,j,j,j,j,j),j,j,j),B.dh,new A.h2("Make a new code",new C.ay4(this,d,e,t),B.fz,B.wW,!1,D.asY)],k))}h=A.yx(A.aL(u,B.ac,j,B.i,B.n,0,B.t),B.bo)
+break A}if(q instanceof A.ht){h=A.xd(j,B.lt,A.l7(A.GB(q.c.a),h),i)
 break A}h=B.f0
-break A}r=h}return A.fh(A.nj(!0,A.V(i,j,j,j,j,j,j,j,j,j)),new A.dh(B.fQ,j,j,A.lH(new A.dG(F.uk,r,j),j,B.d7,j,B.am),j),j,D.asg)}}
+break A}r=h}return A.fk(A.nm(!0,A.U(i,j,j,j,j,j,j,j,j,j)),new A.di(B.fR,j,j,A.lL(new A.dJ(F.ut,r,j),j,B.d7,j,B.am),j),j,D.asM)}}
 var z=a.updateTypes([])
-C.axv.prototype={
+C.ay1.prototype={
 $1(d){var x=null
-return A.vi(A.b([A.eo(D.aoQ,x,x,x,new C.axt(d),x,x),A.iw(D.aoZ,D.arG,new C.axu(d),x)],y.u),x,x,D.aoS,x,D.aoy)},
+return A.vy(A.b([A.eq(D.apc,x,x,x,new C.ay_(d),x,x),A.hz(D.apl,D.as9,new C.ay0(d),x)],y.u),x,x,D.ape,x,D.aoU)},
 $S:64}
-C.axt.prototype={
-$0(){return A.cR(this.a,!1).ev(!1)},
+C.ay_.prototype={
+$0(){return A.cS(this.a,!1).ey(!1)},
 $S:0}
-C.axu.prototype={
-$0(){return A.cR(this.a,!1).ev(!0)},
+C.ay0.prototype={
+$0(){return A.cS(this.a,!1).ey(!0)},
 $S:0}
-C.axw.prototype={
+C.ay2.prototype={
 $0(){var x=this.a.a
 if(x==null)x=""
-return this.b.z1(this.c,x)},
+return this.b.zf(this.c,x)},
 $S:0}
-C.axx.prototype={
+C.ay3.prototype={
 $0(){var x=this,w=x.a.a
 if(w==null)w=""
-return x.b.z1(x.c,x.d.gaEl()+"://open/join?code="+w)},
+return x.b.zf(x.c,x.d.gaFf()+"://open/join?code="+w)},
 $S:0}
-C.axy.prototype={
+C.ay4.prototype={
 $0(){var x=this
-return x.a.vW(x.b,x.c,x.d.b)},
+return x.a.w9(x.b,x.c,x.d.b)},
 $S:0};(function inheritance(){var x=a.inherit,w=a.inheritMany
-x(C.wu,A.mh)
-x(C.axv,A.ft)
-w(A.hu,[C.axt,C.axu,C.axw,C.axx,C.axy])})()
-A.jq(b.typeUniverse,JSON.parse('{"wu":{"Q":[],"c":[]}}'))
-var y=(function rtii(){var x=A.U
-return{E:x("ki"),F:x("fO"),x:x("ar<f?>"),u:x("y<c>"),y:x("iB"),t:x("e4"),q:x("a6<f>"),r:x("ov"),e:x("w"),v:x("~")}})();(function constants(){D.Ym=new A.b6(58240,"MaterialIcons",null,!1)
-D.Yn=new A.b6(58241,"MaterialIcons",null,!1)
-D.aoy=new A.bm("Make a new code?",null,null,null,null,null,null,null,null,null,null)
-D.aoQ=new A.bm("Keep this code",null,null,null,null,null,null,null,null,null,null)
-D.aoS=new A.bm("The old code stops working right away. People already in the team stay in. Share the new code with anyone still joining.",null,null,null,null,null,null,null,null,null,null)
-D.aoZ=new A.bm("Make a new code",null,null,null,null,null,null,null,null,null,null)
-D.arG=new A.a6("confirm-reset-code",y.q)
-D.asg=new A.a6("invite-screen",y.q)
-D.asr=new A.a6("reset-invite-code",y.q)})()};
-(a=>{a["zaf5CzKmvELL9FXiMsYevQ0aQe4="]=a.current})($__dart_deferred_initializers__);
+x(C.wM,A.ml)
+x(C.ay1,A.fw)
+w(A.hx,[C.ay_,C.ay0,C.ay2,C.ay3,C.ay4])})()
+A.ju(b.typeUniverse,JSON.parse('{"wM":{"R":[],"d":[]}}'))
+var y=(function rtii(){var x=A.V
+return{E:x("kn"),F:x("fS"),x:x("aq<f?>"),u:x("y<d>"),y:x("iF"),t:x("e6"),q:x("a6<f>"),r:x("ox"),e:x("w"),v:x("~")}})();(function constants(){D.YD=new A.b9(58240,"MaterialIcons",null,!1)
+D.YE=new A.b9(58241,"MaterialIcons",null,!1)
+D.aoU=new A.bl("Make a new code?",null,null,null,null,null,null,null,null,null,null)
+D.apc=new A.bl("Keep this code",null,null,null,null,null,null,null,null,null,null)
+D.ape=new A.bl("The old code stops working right away. People already in the team stay in. Share the new code with anyone still joining.",null,null,null,null,null,null,null,null,null,null)
+D.apl=new A.bl("Make a new code",null,null,null,null,null,null,null,null,null,null)
+D.as9=new A.a6("confirm-reset-code",y.q)
+D.asM=new A.a6("invite-screen",y.q)
+D.asY=new A.a6("reset-invite-code",y.q)})()};
+(a=>{a["j6qlWOjFG1+0EzUcMhZnf+MT+p4="]=a.current})($__dart_deferred_initializers__);

@@ -1,9 +1,9 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,B={a_T:function a_T(d,e,f){this.c=d
+$__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,B={a0l:function a0l(d,e,f){this.c=d
 this.d=e
 this.a=f},
-bcl(d,e){return new B.Cc(e,d,"pendingMembersProvider",null,null,null,!0)},
-Cc:function Cc(d,e,f,g,h,i,j){var _=this
+bdz(d,e){return new B.Cz(e,d,"pendingMembersProvider",null,null,null,!0)},
+Cz:function Cz(d,e,f,g,h,i,j){var _=this
 _.r=d
 _.w=e
 _.b=f
@@ -11,180 +11,180 @@ _.c=g
 _.d=h
 _.e=i
 _.f=j},
-a3l:function a3l(d,e,f,g,h){var _=this
+a3P:function a3P(d,e,f,g,h){var _=this
 _.b=d
 _.c=e
 _.d=f
 _.e=g
 _.f=h},
-afo:function afo(){},
-afp:function afp(){},
-afq:function afq(){},
-bx4(){return new B.ww(null)},
-bCS(d){var x=C.d.pV(C.d.cU(d),A.bL("\\s+",!0,!1)),w=A.a3(x).i("aH<1>")
-w=A.aOn(new A.aH(x,new B.b2k(),w),2,w.i("J.E"))
-return A.kE(w,new B.b2l(),A.k(w).i("J.E"),y.R).pp(0).toUpperCase()},
-ww:function ww(d){this.a=d},
-axG:function axG(d,e,f,g){var _=this
+afV:function afV(){},
+afW:function afW(){},
+afX:function afX(){},
+byE(){return new B.wO(null)},
+bEB(d){var x=C.d.q1(C.d.cV(d),A.bK("\\s+",!0,!1)),w=A.a4(x).i("aH<1>")
+w=A.aP2(new A.aH(x,new B.b3k(),w),2,w.i("J.E"))
+return A.kK(w,new B.b3l(),A.j(w).i("J.E"),y.R).px(0).toUpperCase()},
+wO:function wO(d){this.a=d},
+ayc:function ayc(d,e,f,g){var _=this
 _.a=d
 _.b=e
 _.c=f
 _.d=g},
-ahA:function ahA(d,e,f){this.e=d
+ai6:function ai6(d,e,f){this.e=d
 this.f=e
 this.a=f},
-b2q:function b2q(d,e){this.a=d
+b3q:function b3q(d,e){this.a=d
 this.b=e},
-b2p:function b2p(){},
-b2o:function b2o(d,e,f,g){var _=this
+b3p:function b3p(){},
+b3o:function b3o(d,e,f,g){var _=this
 _.a=d
 _.b=e
 _.c=f
 _.d=g},
-b2m:function b2m(d,e){this.a=d
+b3m:function b3m(d,e){this.a=d
 this.b=e},
-b2n:function b2n(d,e){this.a=d
+b3n:function b3n(d,e){this.a=d
 this.b=e},
-b2k:function b2k(){},
-b2l:function b2l(){}},D,E
+b3k:function b3k(){},
+b3l:function b3l(){}},D,E
 J=c[1]
 A=c[0]
 C=c[2]
 B=a.updateHolder(c[10],B)
 D=c[33]
 E=c[30]
-B.a_T.prototype={
+B.a0l.prototype={
 G(d){var x=null,w=A.bs(8.96),v=A.B(d).ok.at
-v=v==null?x:v.wz(C.l,C.T)
-return A.bQ(C.O,A.V(this.c,x,x,x,x,x,v,x,x,x),C.q,x,x,new A.bA(this.d,x,x,w,x,x,C.M),x,32,x,x,x,x,x,32)}}
-B.Cc.prototype={
-j(d){return"pendingMembersProvider("+A.j(this.w)+")"},
-ei(d){return A.oF(d,y.G)},
-dY(d){var x=A.ai(this.w)
-return d.b8($.jw(),y.y).aNx(x)},
+v=v==null?x:v.wN(C.l,C.T)
+return A.bQ(C.P,A.U(this.c,x,x,x,x,x,v,x,x,x),C.r,x,x,new A.bC(this.d,x,x,w,x,x,C.N),x,32,x,x,x,x,x,32)}}
+B.Cz.prototype={
+j(d){return"pendingMembersProvider("+A.i(this.w)+")"},
+ek(d){return A.oK(d,y.G)},
+dY(d){var x=A.ah(this.w)
+return d.b3($.jz(),y.y).aOt(x)},
 k(d,e){if(e==null)return!1
-return e instanceof B.Cc&&J.d(e.w,this.w)},
+return e instanceof B.Cz&&J.c(e.w,this.w)},
 gu(d){return J.M(this.w)}}
-B.a3l.prototype={
-$1(d){return new B.Cc(this,d,"pendingMembersProvider",null,null,null,!0)},
+B.a3P.prototype={
+$1(d){return new B.Cz(this,d,"pendingMembersProvider",null,null,null,!0)},
 j(d){return"pendingMembersProvider"}}
-B.afo.prototype={}
-B.afp.prototype={}
-B.afq.prototype={}
-B.ww.prototype={
-DZ(d,e,f,g,h){return this.anD(d,e,f,g,h)},
-anD(d,e,f,g,h){var x=0,w=A.u(y.H),v=1,u=[],t=[],s,r,q,p,o,n,m,l
-var $async$DZ=A.p(function(i,j){if(i===1){u.push(j)
-x=v}for(;;)switch(x){case 0:m=A.bB(d,C.aR,y.J)
+B.afV.prototype={}
+B.afW.prototype={}
+B.afX.prototype={}
+B.wO.prototype={
+Ei(d,e,f,g,h){return this.aoo(d,e,f,g,h)},
+aoo(d,e,f,g,h){var x=0,w=A.t(y.H),v=1,u=[],t=[],s,r,q,p,o,n,m,l
+var $async$Ei=A.o(function(i,j){if(i===1){u.push(j)
+x=v}for(;;)switch(x){case 0:m=A.bD(d,C.aS,y.J)
 m.toString
 s=m
 r=d.ao(y.q).f
 v=3
 x=6
-return A.m(e.c9($.jw(),y.y).aH7(h,g.a),$async$DZ)
+return A.m(e.bT($.jz(),y.y).aI2(h,g.a),$async$Ei)
 case 6:o=g.c
 q=o.length===0?"New member":o
-r.pU(A.tZ(null,null,null,null,null,C.K,null,A.V(h?q+" can now use the app.":"Request declined.",null,null,null,null,null,null,null,null,null),null,C.em,null,null,null,null,null,null,null,null,null,null))
+r.q0(A.u9(null,null,null,null,null,C.K,null,A.U(h?q+" can now use the app.":"Request declined.",null,null,null,null,null,null,null,null,null),null,C.en,null,null,null,null,null,null,null,null,null,null))
 t.push(5)
 x=4
 break
 case 3:v=2
 l=u.pop()
 m=A.X(l)
-if(m instanceof A.iv){p=m
-r.pU(A.tZ(null,null,null,null,null,C.K,null,A.V(A.l0(p,s),null,null,null,null,null,null,null,null,null),null,C.em,null,null,null,null,null,null,null,null,null,null))}else throw l
+if(m instanceof A.iA){p=m
+r.q0(A.u9(null,null,null,null,null,C.K,null,A.U(A.l7(p,s),null,null,null,null,null,null,null,null,null),null,C.en,null,null,null,null,null,null,null,null,null,null))}else throw l
 t.push(5)
 x=4
 break
 case 2:t=[1]
 case 4:v=1
-e.fX(B.bcl(f,$.baw()))
+e.h_(B.bdz(f,$.bbF()))
 x=t.pop()
 break
-case 5:return A.r(null,w)
-case 1:return A.q(u.at(-1),w)}})
-return A.t($async$DZ,w)},
-cY(d,e){var x,w,v,u,t=null,s="Join requests"
-A.bB(d,C.aR,y.J).toString
-x=e.b8($.oL(),y.i)
-w=x instanceof A.lG?x.b.a:t
-v=A.nj(!0,A.V(s,t,t,t,t,t,t,t,t,t))
+case 5:return A.q(null,w)
+case 1:return A.p(u.at(-1),w)}})
+return A.r($async$Ei,w)},
+cZ(d,e){var x,w,v,u,t=null,s="Join requests"
+A.bD(d,C.aS,y.J).toString
+x=e.b3($.oP(),y.i)
+w=x instanceof A.lK?x.b.a:t
+v=A.nm(!0,A.U(s,t,t,t,t,t,t,t,t,t))
 if(w!=null){u=w.d
-u=!(u===C.qV||u===C.qW)}else u=!0
-return A.fh(v,u?new A.aJ(C.d7,A.wW(t,E.wJ,"Only Admins can see this.",s),t):new B.ahA(w.b,new B.axG(this,d,e,w),t),t,D.asx)}}
-B.ahA.prototype={
-cY(d,e){var x,w,v,u,t,s,r=null,q="Join requests",p=A.bB(d,C.aR,y.J)
+u=!(u===C.r0||u===C.r1)}else u=!0
+return A.fk(v,u?new A.aI(C.d7,A.xd(t,E.wT,"Only Admins can see this.",s),t):new B.ai6(w.b,new B.ayc(this,d,e,w),t),t,D.at3)}}
+B.ai6.prototype={
+cZ(d,e){var x,w,v,u,t,s,r=null,q="Join requests",p=A.bD(d,C.aS,y.J)
 p.toString
-x=e.b8(B.bcl(this.e,$.baw()),y.A)
-w=A.aqn(r)
-A:{v=x instanceof A.io
+x=e.b3(B.bdz(this.e,$.bbF()),y.A)
+w=A.aqU(r)
+A:{v=x instanceof A.hT
 u=r
 if(v){u=x.b.a
 t=u
-s=J.f8(t)}else s=!1
-if(s){p=A.kD(A.b([A.wW(r,D.YK,"No one is waiting.",q)],y.p),r,r,C.d7,r,r,!1)
+s=J.fb(t)}else s=!1
+if(s){p=A.kJ(A.b([A.xd(r,D.Z0,"No one is waiting.",q)],y.p),r,r,C.d7,r,r,!1)
 break A}s={}
 s.a=null
 if(v){s.a=u
-p=A.biS(new B.b2o(s,this,p,w),J.cd(u),C.d7,new B.b2p())
-break A}if(x instanceof A.hq){p=A.kD(A.b([A.wW(r,C.lo,A.l0(A.Gi(x.c.a),p),q)],y.p),r,r,C.d7,r,r,!1)
+p=A.bkb(new B.b3o(s,this,p,w),J.c6(u),C.d7,new B.b3p())
+break A}if(x instanceof A.ht){p=A.kJ(A.b([A.xd(r,C.lt,A.l7(A.GB(x.c.a),p),q)],y.p),r,r,C.d7,r,r,!1)
 break A}p=C.f0
-break A}return A.aH5(p,A.v4(),new B.b2q(this,e))}}
+break A}return A.aHD(p,A.vk(),new B.b3q(this,e))}}
 var z=a.updateTypes([])
-B.axG.prototype={
+B.ayc.prototype={
 $2$approve(d,e){var x=this
-return x.a.DZ(x.b,x.c,x.d.b,d,e)},
+return x.a.Ei(x.b,x.c,x.d.b,d,e)},
 $C:"$2$approve",
 $R:1,
-$D(){return{approve:C.axb}},
-$S:885}
-B.b2q.prototype={
-$0(){var x=this.b,w=B.bcl(this.a.e,$.baw()).gvI()
-if(x.e==null)A.a1(A.as('Using "ref" when a widget is about to or has been unmounted is unsafe.\nRef relies on BuildContext, and BuildContext is unsafe to use when the widget is deactivated.\nTo safely refer to the state of providers inside State.dispose(), save the provider state in a field of your State class.'))
-return A.Lg(x,!1).aOo(w,y.x)},
+$D(){return{approve:C.axI}},
+$S:906}
+B.b3q.prototype={
+$0(){var x=this.b,w=B.bdz(this.a.e,$.bbF()).goN()
+if(x.e==null)A.a1(A.ak('Using "ref" when a widget is about to or has been unmounted is unsafe.\nRef relies on BuildContext, and BuildContext is unsafe to use when the widget is deactivated.\nTo safely refer to the state of providers inside State.dispose(), save the provider state in a field of your State class.'))
+return A.LE(x,!1).aPj(w,y.x)},
 $S:7}
-B.b2p.prototype={
-$2(d,e){return C.dE},
-$S:205}
-B.b2o.prototype={
-$2(d,e){var x,w,v,u,t=null,s=J.cD(this.a.a,e),r=s.c
+B.b3p.prototype={
+$2(d,e){return C.dh},
+$S:248}
+B.b3o.prototype={
+$2(d,e){var x,w,v,u,t=null,s=J.cz(this.a.a,e),r=s.c
 if(r.length===0)r="New member"
-x=B.bCS(r)
+x=B.bEB(r)
 w=y.W.a(A.B(d).c.h(0,A.bu(y.N)))
 w.toString
 v=y.p
 u=this.b
-return A.yc(A.aK(A.b([A.bf(A.b([new B.a_T(x,w.cx[C.f.aj(e,6)],t),C.cK,A.c0(A.aK(A.b([A.V(r,t,t,t,t,t,A.B(d).ok.x,t,t,t),A.V("Asked "+this.d.dm(s.d.TI()),t,t,t,t,t,A.B(d).ok.Q,t,t,t)],v),C.Y,t,C.i,C.n,0,C.t),1)],v),C.r,t,C.i,C.n,0,t),C.a0,A.bf(A.b([A.c0(A.C4(A.V("Decline",t,t,t,t,t,t,t,t,t),t,new B.b2m(u,s),t),1),C.eD,A.c0(A.iw(A.V("Approve",t,t,t,t,t,t,t,t,t),t,new B.b2n(u,s),t),1)],v),C.r,t,C.i,C.n,0,t)],v),C.af,t,C.i,C.n,0,C.t),C.d7)},
-$S:886}
-B.b2m.prototype={
+return A.yx(A.aL(A.b([A.bh(A.b([new B.a0l(x,w.cx[C.f.aj(e,6)],t),C.cL,A.bZ(A.aL(A.b([A.U(r,t,t,t,t,t,A.B(d).ok.x,t,t,t),A.U("Asked "+this.d.ds(s.d.U8()),t,t,t,t,t,A.B(d).ok.Q,t,t,t)],v),C.a2,t,C.i,C.n,0,C.t),1)],v),C.q,t,C.i,C.n,0,t),C.a_,A.bh(A.b([A.bZ(A.Cq(A.U("Decline",t,t,t,t,t,t,t,t,t),t,new B.b3m(u,s),t),1),C.e2,A.bZ(A.hz(A.U("Approve",t,t,t,t,t,t,t,t,t),t,new B.b3n(u,s),t),1)],v),C.q,t,C.i,C.n,0,t)],v),C.ac,t,C.i,C.n,0,C.t),C.d7)},
+$S:907}
+B.b3m.prototype={
 $0(){return this.a.f.$2$approve(this.b,!1)},
 $S:0}
-B.b2n.prototype={
+B.b3n.prototype={
 $0(){return this.a.f.$2$approve(this.b,!0)},
 $S:0}
-B.b2k.prototype={
+B.b3k.prototype={
 $1(d){return d.length!==0},
 $S:19}
-B.b2l.prototype={
+B.b3l.prototype={
 $1(d){return d[0]},
 $S:30};(function inheritance(){var x=a.mixin,w=a.inherit,v=a.inheritMany
-w(B.a_T,A.a4)
-w(B.afp,A.d2)
-w(B.afq,B.afp)
-w(B.Cc,B.afq)
-w(B.afo,A.oE)
-w(B.a3l,B.afo)
-v(A.mh,[B.ww,B.ahA])
-v(A.ft,[B.axG,B.b2k,B.b2l])
-v(A.hu,[B.b2q,B.b2m,B.b2n])
-v(A.p7,[B.b2p,B.b2o])
-x(B.afo,A.kf)
-x(B.afp,A.cn)
-x(B.afq,A.kg)})()
-A.jq(b.typeUniverse,JSON.parse('{"a_T":{"a4":[],"c":[]},"Cc":{"d2":["ar<v<i4>>","v<i4>","v<i4>/"],"cn":["v<i4>"],"aV":["ar<v<i4>>"],"cl":["ar<v<i4>>"],"c2":[],"cy":["ar<v<i4>>"],"bY":[],"aV.0":"ar<v<i4>>","cn.0":"v<i4>"},"a3l":{"eB":[],"c2":[],"k2":[],"bY":[]},"ww":{"Q":[],"c":[]},"ahA":{"Q":[],"c":[]}}'))
-var y=(function rtii(){var x=A.U
-return{J:x("fO"),N:x("kj"),A:x("ar<v<i4>>"),x:x("R<~>"),p:x("y<c>"),G:x("v<i4>"),y:x("iB"),i:x("e4"),R:x("f"),q:x("ov"),W:x("kj?"),H:x("~")}})();(function constants(){D.YK=new A.b6(61734,"MaterialIcons",null,!1)
-D.asx=new A.a6("join-requests-screen",A.U("a6<f>"))})();(function lazyInitializers(){var x=a.lazyFinal
-x($,"bR5","baw",()=>{A.cq()
-return new B.a3l("pendingMembersProvider",null,null,null,!0)})})()};
-(a=>{a["WJ2nzIpFL7P7Ih9gPL7Q8r2aPb0="]=a.current})($__dart_deferred_initializers__);
+w(B.a0l,A.a5)
+w(B.afW,A.d2)
+w(B.afX,B.afW)
+w(B.Cz,B.afX)
+w(B.afV,A.oJ)
+w(B.a3P,B.afV)
+v(A.ml,[B.wO,B.ai6])
+v(A.fw,[B.ayc,B.b3k,B.b3l])
+v(A.hx,[B.b3q,B.b3m,B.b3n])
+v(A.pb,[B.b3p,B.b3o])
+x(B.afV,A.kl)
+x(B.afW,A.co)
+x(B.afX,A.km)})()
+A.ju(b.typeUniverse,JSON.parse('{"a0l":{"a5":[],"d":[]},"Cz":{"d2":["aq<v<i9>>","v<i9>","v<i9>/"],"co":["v<i9>"],"aV":["aq<v<i9>>"],"cn":["aq<v<i9>>"],"c2":[],"cA":["aq<v<i9>>"],"c_":[],"aV.0":"aq<v<i9>>","co.0":"v<i9>"},"a3P":{"eF":[],"c2":[],"k7":[],"c_":[]},"wO":{"R":[],"d":[]},"ai6":{"R":[],"d":[]}}'))
+var y=(function rtii(){var x=A.V
+return{J:x("fS"),N:x("ko"),A:x("aq<v<i9>>"),x:x("P<~>"),p:x("y<d>"),G:x("v<i9>"),y:x("iF"),i:x("e6"),R:x("f"),q:x("ox"),W:x("ko?"),H:x("~")}})();(function constants(){D.Z0=new A.b9(61734,"MaterialIcons",null,!1)
+D.at3=new A.a6("join-requests-screen",A.V("a6<f>"))})();(function lazyInitializers(){var x=a.lazyFinal
+x($,"bT0","bbF",()=>{A.cq()
+return new B.a3P("pendingMembersProvider",null,null,null,!0)})})()};
+(a=>{a["FAFxtkjviEaNJxUtxUhzk0891+s="]=a.current})($__dart_deferred_initializers__);
