@@ -1,9 +1,9 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-bCz(d){return new B.ug(d,null)},
-ug:function ug(d,e){this.d=d
+bDi(d){return new B.uo(d,null)},
+uo:function uo(d,e){this.d=d
 this.a=e},
-T4:function T4(d,e,f,g){var _=this
+Tc:function Tc(d,e,f,g){var _=this
 _.w=d
 _.x=e
 _.y=f
@@ -12,25 +12,25 @@ _.at=_.as=_.Q=!1
 _.ay=_.ax=null
 _.d=$
 _.c=_.a=null},
-b53:function b53(d){this.a=d},
-b54:function b54(d,e){this.a=d
+b5D:function b5D(d){this.a=d},
+b5E:function b5E(d,e){this.a=d
 this.b=e},
-b55:function b55(d){this.a=d},
-b56:function b56(d){this.a=d},
-b57:function b57(d){this.a=d},
-b58:function b58(d,e){this.a=d
+b5F:function b5F(d){this.a=d},
+b5G:function b5G(d){this.a=d},
+b5H:function b5H(d){this.a=d},
+b5I:function b5I(d,e){this.a=d
 this.b=e},
-b59:function b59(d){this.a=d},
-b5b:function b5b(d,e){this.a=d
+b5J:function b5J(d){this.a=d},
+b5L:function b5L(d,e){this.a=d
 this.b=e},
-b5h:function b5h(d,e){this.a=d
+b5R:function b5R(d,e){this.a=d
 this.b=e},
-b5c:function b5c(d){this.a=d},
-b5a:function b5a(d){this.a=d},
-b5d:function b5d(d){this.a=d},
-b5e:function b5e(d){this.a=d},
-b5g:function b5g(d){this.a=d},
-b5f:function b5f(d){this.a=d}},D,E,F,G
+b5M:function b5M(d){this.a=d},
+b5K:function b5K(d){this.a=d},
+b5N:function b5N(d){this.a=d},
+b5O:function b5O(d){this.a=d},
+b5Q:function b5Q(d){this.a=d},
+b5P:function b5P(d){this.a=d}},D,E,F,G
 A=c[0]
 C=c[2]
 B=a.updateHolder(c[3],B)
@@ -38,10 +38,10 @@ D=c[25]
 E=c[16]
 F=c[15]
 G=c[23]
-B.ug.prototype={
+B.uo.prototype={
 a7(){var x=$.ab()
-return new B.T4(new A.b1(null,y.o),new A.dH(C.b9,x),new A.dH(C.b9,x),new A.dH(C.b9,x))}}
-B.T4.prototype={
+return new B.Tc(new A.b6(null,y.o),new A.dH(C.ba,x),new A.dH(C.ba,x),new A.dH(C.ba,x))}}
+B.Tc.prototype={
 l(){var x=this,w=x.x,v=w.al$=$.ab()
 w.ae$=0
 w=x.y
@@ -51,157 +51,157 @@ w=x.z
 w.al$=v
 w.ae$=0
 x.au()},
-ES(){var x=0,w=A.t(y.v),v=1,u=[],t=[],s=this,r,q,p,o
-var $async$ES=A.o(function(d,e){if(d===1){u.push(e)
-x=v}for(;;)switch(x){case 0:s.P(new B.b53(s))
+EU(){var x=0,w=A.t(y.v),v=1,u=[],t=[],s=this,r,q,p,o
+var $async$EU=A.o(function(d,e){if(d===1){u.push(e)
+x=v}for(;;)switch(x){case 0:s.P(new B.b5D(s))
 v=3
 x=6
-return A.m(s.gdJ().bf($.ni(),y.s).W0(),$async$ES)
+return A.m(s.gds().be($.np(),y.s).W2(),$async$EU)
 case 6:t.push(5)
 x=4
 break
 case 3:v=2
 o=u.pop()
 p=A.X(o)
-if(p instanceof A.iA){r=p
-if(s.c!=null)s.P(new B.b54(s,r))}else throw o
+if(p instanceof A.iE){r=p
+if(s.c!=null)s.P(new B.b5E(s,r))}else throw o
 t.push(5)
 x=4
 break
 case 2:t=[1]
 case 4:v=1
-if(s.c!=null)s.P(new B.b55(s))
+if(s.c!=null)s.P(new B.b5F(s))
 x=t.pop()
 break
 case 5:return A.q(null,w)
 case 1:return A.p(u.at(-1),w)}})
-return A.r($async$ES,w)},
-AA(){var x=0,w=A.t(y.v),v,u=2,t=[],s=[],r=this,q,p,o,n,m,l
-var $async$AA=A.o(function(d,e){if(d===1){t.push(e)
+return A.r($async$EU,w)},
+AD(){var x=0,w=A.t(y.v),v,u=2,t=[],s=[],r=this,q,p,o,n,m,l
+var $async$AD=A.o(function(d,e){if(d===1){t.push(e)
 x=u}for(;;)switch(x){case 0:m=r.w.gR()
-m=m==null?null:m.mm()
+m=m==null?null:m.mn()
 if(m!==!0){x=1
-break}r.P(new B.b56(r))
+break}r.P(new B.b5G(r))
 u=4
-m=r.gdJ().bf($.ni(),y.s)
+m=r.gds().be($.np(),y.s)
 o=r.x.a.a
 x=7
-return A.m(m.aff(r.y.a.a,o,r.z.a.a),$async$AA)
+return A.m(m.afi(r.y.a.a,o,r.z.a.a),$async$AD)
 case 7:q=e
 if(r.c==null){s=[1]
 x=5
-break}if(q===C.Oh)r.P(new B.b57(r))
+break}if(q===C.Ok)r.P(new B.b5H(r))
 s.push(6)
 x=5
 break
 case 4:u=3
 l=t.pop()
 m=A.X(l)
-if(m instanceof A.iA){p=m
-if(r.c!=null)r.P(new B.b58(r,p))}else throw l
+if(m instanceof A.iE){p=m
+if(r.c!=null)r.P(new B.b5I(r,p))}else throw l
 s.push(6)
 x=5
 break
 case 3:s=[2]
 case 5:u=2
-if(r.c!=null)r.P(new B.b59(r))
+if(r.c!=null)r.P(new B.b5J(r))
 x=s.pop()
 break
 case 6:case 1:return A.q(v,w)
 case 2:return A.p(t.at(-1),w)}})
-return A.r($async$AA,w)},
-a46(){var x=null,w="/sign-in",v=this.a.d
-return v==null?w:A.iY(x,x,w,x,x,x,A.Z(["from",v],y.w,y.b),x,x).gkU()},
-G(d){var x,w,v,u,t,s,r,q,p,o=this,n=null,m=A.bD(d,C.aS,y.F)
+return A.r($async$AD,w)},
+a48(){var x=null,w="/sign-in",v=this.a.d
+return v==null?w:A.j1(x,x,w,x,x,x,A.Z(["from",v],y.w,y.b),x,x).gkU()},
+G(d){var x,w,v,u,t,s,r,q,p,o=this,n=null,m=A.bD(d,C.aT,y.F)
 m.toString
 x=o.ay
-if(x!=null)return new A.oZ("Confirm your email",n,A.aK(A.b([A.T("We sent a link to "+x+". Open it on this device to finish signing up.",n,n,n,n,n,n,n,n,n),C.bz,new A.h5("Back to sign in",new B.b5b(o,d),C.fz,n,!1,n)],y.u),C.ab,n,C.i,C.m,0,C.t),n,D.PT,n)
+if(x!=null)return new A.p3("Confirm your email",n,A.aI(A.b([A.S("We sent a link to "+x+". Open it on this device to finish signing up.",n,n,n,n,n,n,n,n,n),C.bB,new A.h6("Back to sign in",new B.b5L(o,d),C.fB,n,!1,n)],y.u),C.a6,n,C.i,C.j,0,C.t),n,D.Q_,n)
 w=o.ax
-o.gdJ().aZ($.vy(),y.E)
+o.gds().aR($.vF(),y.E)
 v=y.u
 u=A.b([],v)
-if(w!=null)C.b.M(u,A.b([new A.mv(A.l8(w,m),n),C.aV],v))
+if(w!=null)C.b.M(u,A.b([new A.mz(A.la(w,m),n),C.aV],v))
 t=o.as
-s=o.Q||t?n:o.garv()
-r=A.A(d).ok.z
+s=o.Q||t?n:o.garz()
+r=A.z(d).ok.z
 if(r==null)r=n
-else{q=A.A(d).ax
+else{q=A.z(d).ax
 p=q.rx
-r=r.bT(p==null?q.k3:p)}r=A.b([new A.JG("Continue with Google",s,t,D.atH),C.X,A.T("One tap. No password to remember.",n,n,n,n,n,r,C.aC,n,n),C.bz],v)
-if(!o.at)r.push(A.e1(A.T("Use email instead",n,n,n,n,n,n,n,n,n),D.atz,n,n,new B.b5c(o),n,n))
-else C.b.M(r,A.b([new A.Lf("or",n),C.bz],v))
+r=r.bT(p==null?q.k3:p)}r=A.b([new A.JM("Continue with Google",s,t,D.aui),C.V,A.S("One tap. No password to remember.",n,n,n,n,n,r,C.av,n,n),C.bB],v)
+if(!o.at)r.push(A.e2(A.S("Use email instead",n,n,n,n,n,n,n,n,n),D.au9,n,n,new B.b5M(o),n,n))
+else C.b.M(r,A.b([new A.Ll("or",n),C.bB],v))
 C.b.M(u,r)
 t=o.at
-if(t)C.b.M(u,A.b([A.mX(!0,D.a8j,!1,o.x,A.iE(n,n,n,n,n,n,n,n,!0,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,"Full name",n,!0,!0,!1,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n),!1,n,n,D.ate,n,1,!1,n,n,n,n,n,n,C.ah,C.dG,C.ib,new B.b5d(m)),C.X,A.mX(!0,C.qy,!1,o.y,A.iE(n,n,n,n,n,n,n,n,!0,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,"Email",n,!0,!0,!1,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n),!1,n,n,D.asB,C.jS,1,!1,n,n,n,n,n,n,C.ah,C.eF,C.ib,new B.b5e(m)),C.X,new A.tI(o.z,"Password","At least 8 characters",new B.b5f(m),G.CS,new B.b5g(o),n,D.asU),C.bz,new A.h5("Create account",o.gaCD(),C.dE,n,o.Q,n)],v))
-return new A.oZ("Create your account","Then join your team or set one up.",A.t0(n,new A.Am(A.aK(u,C.ab,n,C.i,C.m,0,C.t),n),o.w),new A.Hs("Already have an account?","Sign in",new B.b5h(o,d),n),D.PT,n)}}
-var z=a.updateTypes(["O<~>()"])
-B.b53.prototype={
+if(t)C.b.M(u,A.b([A.n1(!0,D.a8E,!1,o.x,A.iI(n,n,n,n,n,n,n,n,!0,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,"Full name",n,!0,!0,!1,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n),!1,n,n,D.atL,n,1,!1,n,n,n,n,n,n,C.ah,C.dJ,C.ie,new B.b5N(m)),C.V,A.n1(!0,C.qG,!1,o.y,A.iI(n,n,n,n,n,n,n,n,!0,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,"Email",n,!0,!0,!1,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n),!1,n,n,D.at2,C.jW,1,!1,n,n,n,n,n,n,C.ah,C.eG,C.ie,new B.b5O(m)),C.V,new A.tQ(o.z,"Password","At least 8 characters",new B.b5P(m),G.CV,new B.b5Q(o),n,D.atn),C.bB,new A.h6("Create account",o.gaCH(),C.dG,n,o.Q,n)],v))
+return new A.p3("Create your account","Then join your team or set one up.",A.t6(n,new A.Av(A.aI(u,C.a6,n,C.i,C.j,0,C.t),n),o.w),new A.Hz("Already have an account?","Sign in",new B.b5R(o,d),n),D.Q_,n)}}
+var z=a.updateTypes(["N<~>()"])
+B.b5D.prototype={
 $0(){var x=this.a
 x.as=!0
 x.ax=null},
 $S:0}
-B.b54.prototype={
+B.b5E.prototype={
 $0(){return this.a.ax=this.b},
 $S:0}
-B.b55.prototype={
+B.b5F.prototype={
 $0(){return this.a.as=!1},
 $S:0}
-B.b56.prototype={
+B.b5G.prototype={
 $0(){var x=this.a
 x.Q=!0
 x.ax=null},
 $S:0}
-B.b57.prototype={
+B.b5H.prototype={
 $0(){var x=this.a
-return x.ay=C.d.cV(x.y.a.a)},
+return x.ay=C.d.cF(x.y.a.a)},
 $S:0}
-B.b58.prototype={
+B.b5I.prototype={
 $0(){return this.a.ax=this.b},
 $S:0}
-B.b59.prototype={
+B.b5J.prototype={
 $0(){return this.a.Q=!1},
 $S:0}
-B.b5b.prototype={
-$0(){var x=this.a.a46()
-return A.f4(this.b).jw(x,null)},
+B.b5L.prototype={
+$0(){var x=this.a.a48()
+return A.f6(this.b).jx(x,null)},
 $S:0}
-B.b5h.prototype={
-$0(){var x=this.a.a46()
-return A.f4(this.b).jw(x,null)},
+B.b5R.prototype={
+$0(){var x=this.a.a48()
+return A.f6(this.b).jx(x,null)},
 $S:0}
-B.b5c.prototype={
+B.b5M.prototype={
 $0(){var x=this.a
-return x.P(new B.b5a(x))},
+return x.P(new B.b5K(x))},
 $S:0}
-B.b5a.prototype={
+B.b5K.prototype={
 $0(){return this.a.at=!0},
 $S:0}
-B.b5d.prototype={
-$1(d){return A.oJ(E.bqY(d),this.a)},
+B.b5N.prototype={
+$1(d){return A.oP(E.brD(d),this.a)},
 $S:37}
-B.b5e.prototype={
-$1(d){return A.oJ(A.bgE(d),this.a)},
+B.b5O.prototype={
+$1(d){return A.oP(A.bhk(d),this.a)},
 $S:37}
-B.b5g.prototype={
-$1(d){return this.a.AA()},
+B.b5Q.prototype={
+$1(d){return this.a.AD()},
 $S:21}
-B.b5f.prototype={
-$1(d){return A.oJ(F.br_(d),this.a)},
+B.b5P.prototype={
+$1(d){return A.oP(F.brF(d),this.a)},
 $S:37};(function installTearOffs(){var x=a._instance_0u
 var w
-x(w=B.T4.prototype,"garv","ES",0)
-x(w,"gaCD","AA",0)})();(function inheritance(){var x=a.inherit,w=a.inheritMany
-x(B.ug,A.lh)
-x(B.T4,A.kx)
-w(A.hz,[B.b53,B.b54,B.b55,B.b56,B.b57,B.b58,B.b59,B.b5b,B.b5h,B.b5c,B.b5a])
-w(A.fz,[B.b5d,B.b5e,B.b5g,B.b5f])})()
-A.jv(b.typeUniverse,JSON.parse('{"ug":{"R":[],"c":[]},"T4":{"Y":["ug"]}}'))
-var y={E:A.V("kn"),F:A.V("fU"),s:A.V("ks"),u:A.V("y<c>"),o:A.V("b1<lq>"),w:A.V("f"),q:A.V("a5<f>"),b:A.V("@"),v:A.V("~")};(function constants(){var x=a.makeConstList
-D.a8j=x(["name"],A.V("y<f>"))
-D.PT=new A.a5("sign-up-screen",y.q)
-D.asB=new A.a5("sign-up-email",y.q)
-D.asU=new A.a5("sign-up-password",y.q)
-D.ate=new A.a5("sign-up-name",y.q)
-D.atz=new A.a5("sign-up-use-email",y.q)
-D.atH=new A.a5("sign-up-google",y.q)})()};
-(a=>{a["NwxE5BN3tsxhOrtEjhEawAt+j2s="]=a.current})($__dart_deferred_initializers__);
+x(w=B.Tc.prototype,"garz","EU",0)
+x(w,"gaCH","AD",0)})();(function inheritance(){var x=a.inherit,w=a.inheritMany
+x(B.uo,A.lj)
+x(B.Tc,A.kB)
+w(A.hB,[B.b5D,B.b5E,B.b5F,B.b5G,B.b5H,B.b5I,B.b5J,B.b5L,B.b5R,B.b5M,B.b5K])
+w(A.fz,[B.b5N,B.b5O,B.b5Q,B.b5P])})()
+A.jy(b.typeUniverse,JSON.parse('{"uo":{"R":[],"c":[]},"Tc":{"Y":["uo"]}}'))
+var y={E:A.V("kr"),F:A.V("fV"),s:A.V("kw"),u:A.V("y<c>"),o:A.V("b6<ls>"),w:A.V("f"),q:A.V("a0<f>"),b:A.V("@"),v:A.V("~")};(function constants(){var x=a.makeConstList
+D.a8E=x(["name"],A.V("y<f>"))
+D.Q_=new A.a0("sign-up-screen",y.q)
+D.at2=new A.a0("sign-up-email",y.q)
+D.atn=new A.a0("sign-up-password",y.q)
+D.atL=new A.a0("sign-up-name",y.q)
+D.au9=new A.a0("sign-up-use-email",y.q)
+D.aui=new A.a0("sign-up-google",y.q)})()};
+(a=>{a["P4wQLTsaYnjLHB4SKuSIaeQkpLo="]=a.current})($__dart_deferred_initializers__);
