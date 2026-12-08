@@ -22,7 +22,7 @@ u=A.eZ(d)
 x=2
 return A.m(e.cb($.Ve().gkv(),y.e).hp(f.b),$async$Fi)
 case 2:t=f.c
-v.pY(A.u3(null,null,null,null,null,C.L,null,A.W(f.d===C.jl?"You joined "+t+".":"Request sent to "+t+".",null,null,null,null,null,null,null,null,null),null,C.ep,null,null,null,null,null,null,null,null,null,null))
+v.pY(A.u3(null,null,null,null,null,C.L,null,A.V(f.d===C.jl?"You joined "+t+".":"Request sent to "+t+".",null,null,null,null,null,null,null,null,null),null,C.eq,null,null,null,null,null,null,null,null,null,null))
 u.nn("/today")
 return A.r(null,w)}})
 return A.t($async$Fi,w)},
@@ -30,7 +30,7 @@ d1(d,e){var x,w=null
 A.bB(d,C.aP,y.p).toString
 x=A.bB(d,C.ab,y.j)
 x.toString
-return new A.oW("Join an organization","Enter the 6-character code from a teammate.",new E.wB(this.e,new B.ay0(this,d,e),w),A.dz(A.en(A.W(x.gbt(),w,w,w,w,w,w,w,w,w),w,w,w,new B.ay1(d),w,w),w,w),D.asP,w)}}
+return new A.oW("Join an organization","Enter the 6-character code from a teammate.",new E.wB(this.e,new B.ay0(this,d,e),w),A.dz(A.en(A.V(x.gbt(),w,w,w,w,w,w,w,w,w),w,w,w,new B.ay1(d),w,w),w,w),D.asQ,w)}}
 var z=a.updateTypes([])
 B.ay1.prototype={
 $0(){return A.eZ(this.a).js("/today",null)},
@@ -42,5 +42,5 @@ x(B.wD,A.mh)
 x(B.ay1,A.hx)
 x(B.ay0,A.fv)})()
 A.jr(b.typeUniverse,JSON.parse('{"wD":{"Q":[],"d":[]}}'))
-var y={p:A.T("fP"),j:A.T("aj"),e:A.T("lF"),f:A.T("oB"),a:A.T("~")};(function constants(){D.asP=new A.a9("join-screen",A.T("a9<f>"))})()};
-(a=>{a["hBZxdkxbeR6PZy/n7ksP57+sqvw="]=a.current})($__dart_deferred_initializers__);
+var y={p:A.T("fP"),j:A.T("aj"),e:A.T("lF"),f:A.T("oB"),a:A.T("~")};(function constants(){D.asQ=new A.a8("join-screen",A.T("a8<f>"))})()};
+(a=>{a["Uw6IBojeKWBRgbdIBydvBEVZLS4="]=a.current})($__dart_deferred_initializers__);

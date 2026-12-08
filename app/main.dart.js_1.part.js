@@ -115,7 +115,7 @@ return v==null?w:A.iZ(x,x,w,x,x,x,A.Z(["from",v],y.w,y.b),x,x).gkO()},
 G(d){var x,w,v,u,t,s,r,q,p,o=this,n=null,m=A.bB(d,C.aP,y.F)
 m.toString
 x=o.ay
-if(x!=null)return new A.oW("Confirm your email",n,A.aO(A.b([A.W("We sent a link to "+x+". Open it on this device to finish signing up.",n,n,n,n,n,n,n,n,n),C.bz,new A.h0("Back to sign in",new B.b42(o,d),C.fB,n,!1,n)],y.u),C.ai,n,C.i,C.n,0,C.t),n,D.PH,n)
+if(x!=null)return new A.oW("Confirm your email",n,A.aN(A.b([A.V("We sent a link to "+x+". Open it on this device to finish signing up.",n,n,n,n,n,n,n,n,n),C.bz,new A.h0("Back to sign in",new B.b42(o,d),C.fB,n,!1,n)],y.u),C.ai,n,C.i,C.n,0,C.t),n,D.PH,n)
 w=o.ax
 o.ge2().bb($.vg(),y.E)
 v=y.u
@@ -127,13 +127,13 @@ r=A.A(d).ok.z
 if(r==null)r=n
 else{q=A.A(d).ax
 p=q.rx
-r=r.bT(p==null?q.k3:p)}r=A.b([new A.Jm("Continue with Google",s,t,D.asZ),C.a2,A.W("One tap. No password to remember.",n,n,n,n,n,r,C.aC,n,n),C.bz],v)
-if(!o.at)r.push(A.en(A.W("Use email instead",n,n,n,n,n,n,n,n,n),D.asR,n,n,new B.b43(o),n,n))
+r=r.bT(p==null?q.k3:p)}r=A.b([new A.Jm("Continue with Google",s,t,D.at_),C.a2,A.V("One tap. No password to remember.",n,n,n,n,n,r,C.aC,n,n),C.bz],v)
+if(!o.at)r.push(A.en(A.V("Use email instead",n,n,n,n,n,n,n,n,n),D.asS,n,n,new B.b43(o),n,n))
 else C.b.N(r,A.b([new A.KW("or",n),C.bz],v))
 C.b.N(u,r)
 t=o.at
-if(t)C.b.N(u,A.b([A.mV(!0,D.a80,!1,o.x,A.iF(n,n,n,n,n,n,n,n,!0,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,"Full name",n,!0,!0,!1,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n),!1,n,n,D.asy,n,1,!1,n,n,n,n,n,n,C.ae,C.dG,C.i8,new B.b44(m)),C.a2,A.mV(!0,C.qw,!1,o.y,A.iF(n,n,n,n,n,n,n,n,!0,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,"Email",n,!0,!0,!1,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n),!1,n,n,D.as2,C.jP,1,!1,n,n,n,n,n,n,C.ae,C.eJ,C.i8,new B.b45(m)),C.a2,new A.tu(o.z,"Password","At least 8 characters",new B.b46(m),G.CF,new B.b47(o),n,D.asf),C.bz,new A.h0("Create account",o.gaCm(),C.dC,n,o.Q,n)],v))
-return new A.oW("Create your account","Then join your team or set one up.",A.rP(n,new A.zZ(A.aO(u,C.ai,n,C.i,C.n,0,C.t),n),o.w),new A.H7("Already have an account?","Sign in",new B.b48(o,d),n),D.PH,n)}}
+if(t)C.b.N(u,A.b([A.mV(!0,D.a80,!1,o.x,A.iF(n,n,n,n,n,n,n,n,!0,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,"Full name",n,!0,!0,!1,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n),!1,n,n,D.asz,n,1,!1,n,n,n,n,n,n,C.ae,C.dG,C.i8,new B.b44(m)),C.a2,A.mV(!0,C.qw,!1,o.y,A.iF(n,n,n,n,n,n,n,n,!0,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,"Email",n,!0,!0,!1,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n),!1,n,n,D.as2,C.jP,1,!1,n,n,n,n,n,n,C.ae,C.eJ,C.i8,new B.b45(m)),C.a2,new A.tu(o.z,"Password","At least 8 characters",new B.b46(m),G.CF,new B.b47(o),n,D.asg),C.bz,new A.h0("Create account",o.gaCm(),C.dC,n,o.Q,n)],v))
+return new A.oW("Create your account","Then join your team or set one up.",A.rP(n,new A.zZ(A.aN(u,C.ai,n,C.i,C.n,0,C.t),n),o.w),new A.H7("Already have an account?","Sign in",new B.b48(o,d),n),D.PH,n)}}
 var z=a.updateTypes(["R<~>()"])
 B.b3V.prototype={
 $0(){var x=this.a
@@ -196,12 +196,12 @@ x(B.SI,A.ks)
 w(A.hx,[B.b3V,B.b3W,B.b3X,B.b3Y,B.b3Z,B.b4_,B.b40,B.b42,B.b48,B.b43,B.b41])
 w(A.fv,[B.b44,B.b45,B.b47,B.b46])})()
 A.jr(b.typeUniverse,JSON.parse('{"u0":{"Q":[],"d":[]},"SI":{"Y":["u0"]}}'))
-var y={E:A.T("kj"),F:A.T("fP"),s:A.T("kn"),u:A.T("x<d>"),o:A.T("b2<lk>"),w:A.T("f"),q:A.T("a9<f>"),b:A.T("@"),v:A.T("~")};(function constants(){var x=a.makeConstList
+var y={E:A.T("kj"),F:A.T("fP"),s:A.T("kn"),u:A.T("x<d>"),o:A.T("b2<lk>"),w:A.T("f"),q:A.T("a8<f>"),b:A.T("@"),v:A.T("~")};(function constants(){var x=a.makeConstList
 D.a80=x(["name"],A.T("x<f>"))
-D.PH=new A.a9("sign-up-screen",y.q)
-D.as2=new A.a9("sign-up-email",y.q)
-D.asf=new A.a9("sign-up-password",y.q)
-D.asy=new A.a9("sign-up-name",y.q)
-D.asR=new A.a9("sign-up-use-email",y.q)
-D.asZ=new A.a9("sign-up-google",y.q)})()};
-(a=>{a["/aG1hnvaXJeY+yTbuFm8eBbfJm4="]=a.current})($__dart_deferred_initializers__);
+D.PH=new A.a8("sign-up-screen",y.q)
+D.as2=new A.a8("sign-up-email",y.q)
+D.asg=new A.a8("sign-up-password",y.q)
+D.asz=new A.a8("sign-up-name",y.q)
+D.asS=new A.a8("sign-up-use-email",y.q)
+D.at_=new A.a8("sign-up-google",y.q)})()};
+(a=>{a["1K4AUpQZB//ZDJGDjJ6Cex51R8A="]=a.current})($__dart_deferred_initializers__);

@@ -47,12 +47,12 @@ B.ae3.prototype={}
 var z=a.updateTypes([])
 B.baj.prototype={
 $1(d){var x,w,v,u=null,t=A.A(d),s=this.a,r=s==null
-s=A.W(r?"New invite code":s+" removed",u,u,u,u,u,u,u,u,u)
-x=A.W(r?"The old code no longer works. Share this one with anyone still joining.":"The invite code has changed. Share the new one with anyone still joining.",u,u,u,u,u,u,u,u,u)
+s=A.V(r?"New invite code":s+" removed",u,u,u,u,u,u,u,u,u)
+x=A.V(r?"The old code no longer works. Share this one with anyone still joining.":"The invite code has changed. Share the new one with anyone still joining.",u,u,u,u,u,u,u,u,u)
 w=this.b
 v=t.ok.e
 r=y.e
-v=A.aO(A.b([x,C.aW,A.bde(w,D.asW,v==null?u:v.a7I(t.ax.b,C.T,6),C.aC)],r),C.ai,u,C.i,C.aq,0,C.t)
+v=A.aN(A.b([x,C.aW,A.bde(w,D.asX,v==null?u:v.a7I(t.ax.b,C.T,6),C.aC)],r),C.ai,u,C.i,C.aq,0,C.t)
 return A.vo(A.b([A.en(D.aoZ,u,u,u,new B.bah(w,d),u,u),A.iA(D.aoH,u,new B.bai(d),u)],r),u,u,v,u,s)},
 $S:68}
 B.bah.prototype={
@@ -81,7 +81,7 @@ x(B.ae3,A.kh)})()
 A.jr(b.typeUniverse,JSON.parse('{"Bo":{"d1":["ar<f?>","f?","f?/"],"cp":["f?"],"aW":["ar<f?>"],"cl":["ar<f?>"],"c3":[],"cA":["ar<f?>"],"bY":[],"aW.0":"ar<f?>","cp.0":"f?"},"a0d":{"eF":[],"c3":[],"k4":[],"bY":[]}}'))
 var y={e:A.T("x<d>"),a:A.T("iG"),g:A.T("f?"),f:A.T("~")};(function constants(){D.aoH=new A.bm("Done",null,null,null,null,null,null,null,null,null,null)
 D.aoZ=new A.bm("Copy code",null,null,null,null,null,null,null,null,null,null)
-D.asW=new A.a9("new-invite-code",A.T("a9<f>"))})();(function lazyInitializers(){var x=a.lazyFinal
+D.asX=new A.a8("new-invite-code",A.T("a8<f>"))})();(function lazyInitializers(){var x=a.lazyFinal
 x($,"bRh","baZ",()=>{A.cr()
 return new B.a0d("inviteCodeProvider",null,null,null,!0)})})()};
-(a=>{a["rd2WxKDOixARHSwXxWGnhzo5eiE="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["VDhjujjDJy16bNjvT1cVxFeImd8="]=a.current})($__dart_deferred_initializers__);

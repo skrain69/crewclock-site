@@ -70,24 +70,24 @@ w=o.z
 v=F.bdc(!0,"Welcome","Join your team with a code from a teammate, or set up a new team.","Set up your workspace")
 u=x.ok
 t=u.w
-s=A.W("Create an organization",n,n,n,n,n,t,n,n,n)
+s=A.V("Create an organization",n,n,n,n,n,t,n,n,n)
 u=u.Q
 r=u==null
 if(r)q=n
 else{q=x.ax
 p=q.rx
 q=u.bT(p==null?q.k3:p)}p=y.u
-q=A.b([s,C.cY,A.W("Start a new team and share the code with your crew.",n,n,n,n,n,q,n,n,n),C.aW],p)
+q=A.b([s,C.cY,A.V("Start a new team and share the code with your crew.",n,n,n,n,n,q,n,n,n),C.aW],p)
 if(w!=null)C.b.N(q,A.b([new A.mp(A.l2(w,m),n),C.a2],p))
 q.push(A.mV(!0,n,!1,o.x,A.iF(n,n,n,n,n,n,n,n,!0,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,"Organization name",n,!0,!0,!1,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n),!1,n,n,D.arT,n,1,!1,n,n,new B.b_h(o),n,n,n,C.ae,C.dG,n,new B.b_i(m)))
 q.push(C.a2)
 q.push(new A.h0("Create organization",o.gao4(),C.dC,n,o.y,n))
-m=A.yk(A.rP(n,A.aO(q,C.ai,n,C.i,C.n,0,C.t),o.w),C.bp)
-t=A.W("Join with a code",n,n,n,n,n,t,n,n,n)
+m=A.yk(A.rP(n,A.aN(q,C.ai,n,C.i,C.n,0,C.t),o.w),C.bp)
+t=A.V("Join with a code",n,n,n,n,n,t,n,n,n)
 if(r)u=n
 else{s=x.ax
 r=s.rx
-u=u.bT(r==null?s.k3:r)}return A.fi(n,A.eS(!0,A.dz(A.lH(new A.dH(D.Ro,A.aO(A.b([v,C.bz,m,C.a2,A.yk(A.aO(A.b([t,C.cY,A.W("Enter the 6-character code from a teammate.",n,n,n,n,n,u,n,n,n),C.aW,new G.wB(n,new B.b_j(o),n)],p),C.ai,n,C.i,C.n,0,C.t),C.bp),C.a2,A.dz(A.en(A.W("Sign out",n,n,n,n,n,n,n,n,n),n,n,n,new B.b_k(o),n,n),n,n)],p),C.ai,n,C.i,C.n,0,C.t),n),n,C.bp,n,C.an),n,n),!0,!1,C.X,!0,!0),n,D.arU)}}
+u=u.bT(r==null?s.k3:r)}return A.fi(n,A.eS(!0,A.dz(A.lH(new A.dH(D.Ro,A.aN(A.b([v,C.bz,m,C.a2,A.yk(A.aN(A.b([t,C.cY,A.V("Enter the 6-character code from a teammate.",n,n,n,n,n,u,n,n,n),C.aW,new G.wB(n,new B.b_j(o),n)],p),C.ai,n,C.i,C.n,0,C.t),C.bp),C.a2,A.dz(A.en(A.V("Sign out",n,n,n,n,n,n,n,n,n),n,n,n,new B.b_k(o),n,n),n,n)],p),C.ai,n,C.i,C.n,0,C.t),n),n,C.bp,n,C.an),n,n),!0,!1,C.X,!0,!0),n,D.arU)}}
 var z=a.updateTypes(["R<~>()"])
 B.b_e.prototype={
 $0(){var x=this.a
@@ -118,7 +118,7 @@ x(B.R7,A.ks)
 w(A.hx,[B.b_e,B.b_f,B.b_g,B.b_k])
 w(A.fv,[B.b_h,B.b_i,B.b_j])})()
 A.jr(b.typeUniverse,JSON.parse('{"to":{"Q":[],"d":[]},"R7":{"Y":["to"]}}'))
-var y={F:A.T("fP"),s:A.T("kn"),u:A.T("x<d>"),o:A.T("b2<lk>"),x:A.T("iG"),z:A.T("lF"),q:A.T("a9<f>"),v:A.T("~")};(function constants(){D.Ro=new A.ad(0,480,0,1/0)
-D.arT=new A.a9("org-name",y.q)
-D.arU=new A.a9("onboarding-screen",y.q)})()};
-(a=>{a["kjJcZytB5mWf1BcMadz0yOZwJN0="]=a.current})($__dart_deferred_initializers__);
+var y={F:A.T("fP"),s:A.T("kn"),u:A.T("x<d>"),o:A.T("b2<lk>"),x:A.T("iG"),z:A.T("lF"),q:A.T("a8<f>"),v:A.T("~")};(function constants(){D.Ro=new A.ad(0,480,0,1/0)
+D.arT=new A.a8("org-name",y.q)
+D.arU=new A.a8("onboarding-screen",y.q)})()};
+(a=>{a["UBZbGA0qC0WFU97rH2nVz9B9mqI="]=a.current})($__dart_deferred_initializers__);
