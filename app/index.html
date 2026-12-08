@@ -64,6 +64,21 @@
       display: none; margin: 0; max-width: 280px; padding: 0 24px;
       text-align: center; font-size: 15px; line-height: 1.4; color: #5B5E73;
     }
+    #computer {
+      position: fixed; inset: 0; display: none; overflow-y: auto;
+      flex-direction: column; align-items: center; justify-content: center;
+      gap: 14px; padding: 32px 24px; text-align: center;
+      font-family: -apple-system, system-ui, sans-serif; color: #1F2140;
+    }
+    #computer img.logo { width: 96px; height: 96px; border-radius: 24px; }
+    #computer h1 { margin: 6px 0 0; font-size: 30px; font-weight: 800; }
+    #computer p { margin: 0; max-width: 420px; font-size: 18px; line-height: 1.45; color: #5B5E73; }
+    #computer img.qr { width: 200px; height: 200px; border-radius: 16px; background: #fff; box-shadow: 0 0 0 1px #DCDDF5; }
+    #computer a.button {
+      margin-top: 6px; border-radius: 999px; padding: 14px 30px;
+      background: #3730E8; color: #fff; text-decoration: none;
+      font-size: 17px; font-weight: 700;
+    }
     #loading button {
       display: none; border: 0; border-radius: 999px; padding: 12px 28px;
       background: #3730E8; color: #fff; font: inherit; font-size: 16px; font-weight: 700;
@@ -71,6 +86,15 @@
   </style>
 </head>
 <body>
+  <!-- Shown instead of the app on a computer: it is made for phones. -->
+  <div id="computer">
+    <img class="logo" src="icons/Icon-192.png" alt="">
+    <h1>Open this on your phone</h1>
+    <p>This app works on iPhone, iPad and Android phones and tablets, not on a computer.</p>
+    <img class="qr" id="computer-qr" alt="Code to scan with your iPhone camera">
+    <p>On an iPhone, scan this code with the Camera. On Android, download the app from the website.</p>
+    <a class="button" href="../">Go to the download page</a>
+  </div>
   <div id="loading">
     <img src="icons/Icon-192.png" alt="">
     <div class="bar"></div>
@@ -126,6 +150,34 @@
       if (el) el.remove();
     });
   </script>
-  <script src="flutter_bootstrap.js" async></script>
+  <script>
+    // Phones and tablets get the app. Computers get a note to use a phone
+    // instead (an iPad may call itself a Mac, but it has a touch screen).
+    // The computer here (localhost) still runs it, for building and testing;
+    // add ?computer to the address there to see the note.
+    (function () {
+      var ua = navigator.userAgent;
+      var device = /android|iphone|ipad|ipod/i.test(ua) ||
+        (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+      var local = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) &&
+        !/[?&]computer/.test(location.search);
+      if (device || local) {
+        var s = document.createElement('script');
+        s.src = 'flutter_bootstrap.js';
+        s.async = true;
+        document.body.appendChild(s);
+        return;
+      }
+      clearTimeout(slowTimer);
+      clearTimeout(reloadTimer);
+      var loading = document.getElementById('loading');
+      if (loading) loading.remove();
+      // Each website has its own code (the address differs).
+      var pages = location.pathname.indexOf('/crewclock-site/') === 0;
+      document.getElementById('computer-qr').src =
+        '../iphone-qr-' + (pages ? 'pages' : 'vercel') + '.svg';
+      document.getElementById('computer').style.display = 'flex';
+    })();
+  </script>
 </body>
 </html>
