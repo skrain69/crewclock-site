@@ -65,11 +65,11 @@ v=A.dz(A.ed(A.S("Back to sign in",r,r,r,r,r,r,r,r,r),r,r,r,new B.b_v(d),r,r),r,r
 u=y.u
 if(w!=null)q=A.aI(A.b([A.cr(D.a_v,A.y(d).ax.b,r,56),C.U,A.S("If "+w+" has an account, a reset link is on its way.",r,r,r,r,r,A.y(d).ok.y,C.aw,r,r)],u),C.o,r,C.i,C.j,0,C.t)
 else{t=A.b([],u)
-if(x!=null)C.b.M(t,A.b([new A.mW(A.lr(x,q),r),C.aX],u))
-t.push(A.np(!0,C.qQ,!1,s.x,A.iR(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,"Email",r,!0,!0,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r),!1,r,r,D.auq,C.k3,1,!1,r,r,new B.b_w(s),r,r,r,C.ah,C.eO,r,new B.b_x(q)))
+if(x!=null)C.b.M(t,A.b([new A.mX(A.ls(x,q),r),C.aX],u))
+t.push(A.nq(!0,C.qS,!1,s.x,A.iR(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,"Email",r,!0,!0,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r),!1,r,r,D.aur,C.k4,1,!1,r,r,new B.b_w(s),r,r,r,C.ah,C.eO,r,new B.b_x(q)))
 t.push(C.bC)
 t.push(new A.hd("Send reset link",s.gasv(),C.dK,r,s.y,r))
-q=A.ty(r,A.aI(t,C.a2,r,C.i,C.j,0,C.t),s.w)}return new A.pt("Reset your password","Enter your email. We'll send you a link.",q,v,D.atZ,r)}}
+q=A.ty(r,A.aI(t,C.a2,r,C.i,C.j,0,C.t),s.w)}return new A.pt("Reset your password","Enter your email. We'll send you a link.",q,v,D.au_,r)}}
 var z=a.updateTypes(["N<~>()"])
 B.b_r.prototype={
 $0(){var x=this.a
@@ -78,7 +78,7 @@ x.z=null},
 $S:0}
 B.b_s.prototype={
 $0(){var x=this.a
-return x.Q=C.d.cG(x.x.a.a)},
+return x.Q=C.d.cF(x.x.a.a)},
 $S:0}
 B.b_t.prototype={
 $0(){return this.a.z=this.b},
@@ -96,12 +96,12 @@ B.b_x.prototype={
 $1(d){return A.pc(A.bkJ(d),this.a)},
 $S:37};(function installTearOffs(){var x=a._instance_0u
 x(B.RF.prototype,"gasv","Ad",0)})();(function inheritance(){var x=a.inherit,w=a.inheritMany
-x(B.tx,A.lB)
-x(B.RF,A.kN)
+x(B.tx,A.lC)
+x(B.RF,A.kO)
 w(A.hL,[B.b_r,B.b_s,B.b_t,B.b_u,B.b_v])
 w(A.fG,[B.b_w,B.b_x])})()
 A.jI(b.typeUniverse,JSON.parse('{"tx":{"R":[],"c":[]},"RF":{"a_":["tx"]}}'))
-var y={F:A.V("h1"),s:A.V("mE"),u:A.V("z<c>"),o:A.V("ba<lL>"),q:A.V("Z<f>"),v:A.V("~")};(function constants(){D.a_v=new A.b0(61877,"MaterialIcons",null,!1)
-D.atZ=new A.Z("forgot-password-screen",y.q)
-D.auq=new A.Z("forgot-email",y.q)})()};
-(a=>{a["/zF+qlM4jzQaSEyAMRNtXVAvlP0="]=a.current})($__dart_deferred_initializers__);
+var y={F:A.V("h1"),s:A.V("mF"),u:A.V("z<c>"),o:A.V("ba<lM>"),q:A.V("Z<f>"),v:A.V("~")};(function constants(){D.a_v=new A.b0(61877,"MaterialIcons",null,!1)
+D.au_=new A.Z("forgot-password-screen",y.q)
+D.aur=new A.Z("forgot-email",y.q)})()};
+(a=>{a["Em9H030rur8tnlhGR1A0zM5O8V4="]=a.current})($__dart_deferred_initializers__);

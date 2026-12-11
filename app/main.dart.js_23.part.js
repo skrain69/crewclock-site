@@ -69,11 +69,11 @@ cU(d,e){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j=null,i="Invite people",h=A.bF(d,B.aU,y
 h.toString
 x=A.y(d)
 w=e.ap($.pl(),y.E)
-v=e.ap($.mx(),y.t)
-u=v instanceof A.m8
+v=e.ap($.my(),y.t)
+u=v instanceof A.m9
 t=u?v.b.a:j
 s=u&&v.b.c
-if(t==null)r=A.xU(j,G.xr,"Only Admins can see this.",i)
+if(t==null)r=A.xU(j,G.xt,"Only Admins can see this.",i)
 else{u=$.bg3()
 q=e.ap(E.boQ(t.b,u),y.x)
 A:{p=q instanceof A.h2
@@ -81,7 +81,7 @@ o=j
 if(p){o=q.b.a
 n=o
 u=n==null}else u=!1
-if(u){h=A.xU(j,D.a_6,"No active invite code.",i)
+if(u){h=A.xU(j,D.a_5,"No active invite code.",i)
 break A}u={}
 u.a=null
 if(p){u.a=o
@@ -89,17 +89,17 @@ h=A.S("Share this code or link. Anyone who enters it joins your team right away.
 m=o==null?"":o
 l=x.ok.c
 k=y.u
-u=A.b([h,B.bC,A.C5(B.P,A.biq(m,j,1,l==null?j:l.a9f(x.ax.b,B.N,8),B.aw),B.dx,j),B.bC,new A.hd("Copy code",new C.aAM(u,this,d),B.dK,B.xp,!1,j),B.cn,new A.hd("Copy link",new C.aAN(u,this,d,w),B.fJ,D.a_5,!1,j)],k)
+u=A.b([h,B.bC,A.C5(B.P,A.biq(m,j,1,l==null?j:l.a9f(x.ax.b,B.N,8),B.aw),B.dx,j),B.bC,new A.hd("Copy code",new C.aAM(u,this,d),B.dK,B.xr,!1,j),B.cn,new A.hd("Copy link",new C.aAN(u,this,d,w),B.fJ,D.a_4,!1,j)],k)
 if(s){h=x.ax
 m=h.rx
-B.b.M(u,A.b([B.ie,B.wo,B.aY,A.S("Code shared with the wrong person? Make a new one. The old code stops working right away.",j,j,j,j,j,A.bq(j,j,m==null?h.k3:m,j,j,j,j,j,j,j,j,j,j,j,j,j,j,!0,j,j,j,j,j,j,j,j),j,j,j),B.cn,new A.hd("Make a new code",new C.aAO(this,d,e,t),B.fJ,B.xv,!1,D.av4)],k))}h=A.zb(A.aI(u,B.a2,j,B.i,B.j,0,B.t),B.bs)
-break A}if(q instanceof A.eX){h=A.xU(j,B.lI,A.lr(A.Hx(q.c.a),h),i)
+B.b.M(u,A.b([B.ie,B.wq,B.aY,A.S("Code shared with the wrong person? Make a new one. The old code stops working right away.",j,j,j,j,j,A.bq(j,j,m==null?h.k3:m,j,j,j,j,j,j,j,j,j,j,j,j,j,j,!0,j,j,j,j,j,j,j,j),j,j,j),B.cn,new A.hd("Make a new code",new C.aAO(this,d,e,t),B.fJ,B.xx,!1,D.av5)],k))}h=A.zb(A.aI(u,B.a2,j,B.i,B.j,0,B.t),B.bs)
+break A}if(q instanceof A.eX){h=A.xU(j,B.lJ,A.ls(A.Hx(q.c.a),h),i)
 break A}h=B.eq
-break A}r=h}return A.fj(A.mB(j,!0,new A.kD(i,j)),new A.d1(B.f2,j,j,A.ld(new A.dJ(F.uM,r,j),j,B.dc,j,B.am),j),j,D.auR)}}
+break A}r=h}return A.fj(A.mC(j,!0,new A.kE(i,j)),new A.d1(B.f2,j,j,A.le(new A.dJ(F.uO,r,j),j,B.dc,j,B.am),j),j,D.auS)}}
 var z=a.updateTypes([])
 C.aAL.prototype={
 $1(d){var x=null
-return A.rY(A.b([A.ed(D.aqP,x,x,x,new C.aAJ(d),x,x),A.h5(D.aqY,D.au2,new C.aAK(d),x)],y.u),x,x,D.aqR,x,D.aqu)},
+return A.rY(A.b([A.ed(D.aqQ,x,x,x,new C.aAJ(d),x,x),A.h5(D.aqZ,D.au3,new C.aAK(d),x)],y.u),x,x,D.aqS,x,D.aqv)},
 $S:60}
 C.aAJ.prototype={
 $0(){return A.cM(this.a,!1).es(!1)},
@@ -121,18 +121,18 @@ C.aAO.prototype={
 $0(){var x=this
 return x.a.wH(x.b,x.c,x.d.b)},
 $S:0};(function inheritance(){var x=a.inherit,w=a.inheritMany
-x(C.xp,A.mN)
+x(C.xp,A.mO)
 x(C.aAL,A.fG)
 w(A.hL,[C.aAJ,C.aAK,C.aAM,C.aAN,C.aAO])})()
 A.jI(b.typeUniverse,JSON.parse('{"xp":{"R":[],"c":[]}}'))
 var y=(function rtii(){var x=A.V
-return{E:x("kE"),F:x("h1"),x:x("ac<f?>"),u:x("z<c>"),y:x("iS"),t:x("ec"),q:x("Z<f>"),r:x("p2"),e:x("w"),v:x("~")}})();(function constants(){D.a_5=new A.b0(58240,"MaterialIcons",null,!1)
-D.a_6=new A.b0(58241,"MaterialIcons",null,!1)
-D.aqu=new A.bh("Make a new code?",null,null,null,null,null,null,null,null,null,null)
-D.aqP=new A.bh("Keep this code",null,null,null,null,null,null,null,null,null,null)
-D.aqR=new A.bh("The old code stops working right away. People already in the team stay in. Share the new code with anyone still joining.",null,null,null,null,null,null,null,null,null,null)
-D.aqY=new A.bh("Make a new code",null,null,null,null,null,null,null,null,null,null)
-D.au2=new A.Z("confirm-reset-code",y.q)
-D.auR=new A.Z("invite-screen",y.q)
-D.av4=new A.Z("reset-invite-code",y.q)})()};
-(a=>{a["jWXG0aVGQD3fmsI3wqCUe/EES0o="]=a.current})($__dart_deferred_initializers__);
+return{E:x("kF"),F:x("h1"),x:x("ac<f?>"),u:x("z<c>"),y:x("iS"),t:x("ec"),q:x("Z<f>"),r:x("p2"),e:x("w"),v:x("~")}})();(function constants(){D.a_4=new A.b0(58240,"MaterialIcons",null,!1)
+D.a_5=new A.b0(58241,"MaterialIcons",null,!1)
+D.aqv=new A.bh("Make a new code?",null,null,null,null,null,null,null,null,null,null)
+D.aqQ=new A.bh("Keep this code",null,null,null,null,null,null,null,null,null,null)
+D.aqS=new A.bh("The old code stops working right away. People already in the team stay in. Share the new code with anyone still joining.",null,null,null,null,null,null,null,null,null,null)
+D.aqZ=new A.bh("Make a new code",null,null,null,null,null,null,null,null,null,null)
+D.au3=new A.Z("confirm-reset-code",y.q)
+D.auS=new A.Z("invite-screen",y.q)
+D.av5=new A.Z("reset-invite-code",y.q)})()};
+(a=>{a["A3pWb4xyyZoVq1bIri+IvrLPZ+Q="]=a.current})($__dart_deferred_initializers__);
