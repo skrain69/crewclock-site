@@ -1,15 +1,15 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-bIe(){return new B.ze(null)},
+bIf(){return new B.ze(null)},
 P6(d,e,f,g){var x=0,w=A.r(y.v),v,u,t
 var $async$P6=A.n(function(h,i){if(h===1)return A.o(i,w)
 for(;;)switch(x){case 0:v=d.an(y.r).f
 u=A.fe(d)
-t=e.b2($.WP().ghT(),y.z)
+t=e.b0($.WQ().ghT(),y.z)
 u.nH("/today")
 x=2
 return A.i(t.hC(f),$async$P6)
-case 2:if(g!=null)v.nM(A.r4(null,null,null,null,null,C.M,null,A.S(g,null,null,null,null,null,null,null,null,null),null,C.cI,null,null,null,null,null,null,null,null,null,null))
+case 2:if(g!=null)v.nM(A.r3(null,null,null,null,null,C.M,null,A.S(g,null,null,null,null,null,null,null,null,null),null,C.cH,null,null,null,null,null,null,null,null,null,null))
 return A.p(null,w)}})
 return A.q($async$P6,w)},
 ze:function ze(d){this.a=d},
@@ -42,12 +42,12 @@ F=c[18]
 G=c[19]
 B.ze.prototype={
 cU(a3,a4){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0=null,a1=y.k,a2=a4.ap($.nN(),a1).a.b
-a1=A.a0(A.bkn(a4),a1)
+a1=A.a0(A.bko(a4),a1)
 C.b.eO(a1,new B.aSb())
 x=A.y(a3).ax
 w=x.rx
 v=A.bq(a0,a0,w==null?x.k3:w,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,!0,a0,a0,a0,a0,a0,a0,a0,a0)
-w=A.mB(a0,!0,D.RL)
+w=A.mB(a0,!0,D.RM)
 u=A.b([A.S(a1.length>1?"Tap a team to see its board.":"You are in one team.",a0,a0,a0,a0,a0,v,a0,a0,a0),C.U],y.u)
 for(t=a1.length,s=y.q,r=x.b,q=y.x,p=x.p2,o=x.k2,n=x.d,m=0;m<a1.length;a1.length===t||(0,A.E)(a1),++m){l=a1[m]
 k=l.a
@@ -65,15 +65,15 @@ if(k.e===C.rk)d.push("Waiting to be let in")
 k=A.S(C.b.bp(d," \xb7 "),a0,a0,a0,a0,a0,a0,a0,a0,a0)
 d=i?A.cr(E.xo,r,a0,a0):C.ja
 i=i?a0:new B.aSc(a3,a4,l)
-u.push(new A.ay(C.ew,new A.xH(A.CF(D.YD,new A.Z("team-"+j,s),f,i,a0,k,e,d),C.aC,!1,0,h,a0,a0,a0,a0,!0,C.aO,C.E,new A.cy(g,g,g,g),a0),a0))}u.push(D.aig)
+u.push(new A.ay(C.ew,new A.xH(A.CG(D.YE,new A.Z("team-"+j,s),f,i,a0,k,e,d),C.aC,!1,0,h,a0,a0,a0,a0,!0,C.aO,C.E,new A.cy(g,g,g,g),a0),a0))}u.push(D.aih)
 u.push(A.S("You will be the one who made it. Share its invite code with your crew.",a0,a0,a0,a0,a0,v,a0,a0,a0))
 u.push(C.U)
-u.push(D.az9)
-u.push(D.aik)
+u.push(D.azb)
+u.push(D.ail)
 u.push(A.S("Enter the 6-character code from a teammate.",a0,a0,a0,a0,a0,v,a0,a0,a0))
 u.push(C.U)
 u.push(new G.xr(a0,new B.aSd(a3,a4),a0))
-return A.fj(w,A.k7(u,a0,a0,D.YH,a0,a0,!1),a0,D.aui)}}
+return A.fj(w,A.k7(u,a0,a0,D.YI,a0,a0,!1),a0,D.auj)}}
 B.SA.prototype={
 a8(){return new B.SB(new A.ba(null,y.o),new A.dP(C.bb,$.ae()))}}
 B.SB.prototype={
@@ -91,7 +91,7 @@ u=4
 q=C.d.cG(r.x.a.a)
 l=r.gd5()
 x=7
-return A.i(l.b2($.jP(),y.y).a9p(q),$async$wP)
+return A.i(l.b0($.jP(),y.y).a9p(q),$async$wP)
 case 7:p=e
 n=r.c
 if(n==null){s=[1]
@@ -118,15 +118,15 @@ case 6:case 1:return A.p(v,w)
 case 2:return A.o(t.at(-1),w)}})
 return A.q($async$wP,w)},
 G(d){var x,w=this,v=null,u=w.z,t=y.u,s=A.b([],t)
-if(u!=null){x=A.bE(d,C.aU,y.F)
+if(u!=null){x=A.bF(d,C.aU,y.F)
 x.toString
-C.b.M(s,A.b([new A.mW(A.lr(u,x),v),C.U],t))}s.push(A.np(!0,v,!1,w.x,C.xW,!1,v,v,D.avf,v,1,!1,v,v,new B.b2U(w),v,v,v,C.ah,C.dM,v,new B.b2V(d)))
+C.b.M(s,A.b([new A.mW(A.lr(u,x),v),C.U],t))}s.push(A.np(!0,v,!1,w.x,C.xW,!1,v,v,D.avh,v,1,!1,v,v,new B.b2U(w),v,v,v,C.ah,C.dN,v,new B.b2V(d)))
 s.push(C.U)
-s.push(new A.hd("Make the team",w.gaFd(),C.dJ,v,w.y,D.auH))
+s.push(new A.hd("Make the team",w.gaFe(),C.dK,v,w.y,D.auJ))
 return A.ty(v,A.aI(s,C.a2,v,C.i,C.j,0,C.t),w.w)}}
 var z=a.updateTypes(["N<~>()"])
 B.aSb.prototype={
-$2(d,e){return C.d.ba(d.b,e.b)},
+$2(d,e){return C.d.b6(d.b,e.b)},
 $S:288}
 B.aSc.prototype={
 $0(){B.P6(this.a,this.b,this.c.a.b,null)
@@ -134,8 +134,8 @@ return null},
 $S:0}
 B.aSd.prototype={
 $1(d){var x=this.a,w=y.F,v=d.c
-if(d.d===C.jz){A.bE(x,C.aU,w).toString
-w="You joined "+v+"."}else{A.bE(x,C.aU,w).toString
+if(d.d===C.jz){A.bF(x,C.aU,w).toString
+w="You joined "+v+"."}else{A.bF(x,C.aU,w).toString
 w="Request sent to "+v+"."}B.P6(x,this.b,d.b,w)
 return null},
 $S:165}
@@ -154,26 +154,26 @@ B.b2U.prototype={
 $1(d){return this.a.wP()},
 $S:20}
 B.b2V.prototype={
-$1(d){var x=F.bvG(d),w=A.bE(this.a,C.aU,y.F)
+$1(d){var x=F.bvH(d),w=A.bF(this.a,C.aU,y.F)
 w.toString
-return A.pd(x,w)},
+return A.pc(x,w)},
 $S:37};(function installTearOffs(){var x=a._instance_0u
-x(B.SB.prototype,"gaFd","wP",0)})();(function inheritance(){var x=a.inherit,w=a.inheritMany
+x(B.SB.prototype,"gaFe","wP",0)})();(function inheritance(){var x=a.inherit,w=a.inheritMany
 x(B.ze,A.mN)
-x(B.aSb,A.pL)
+x(B.aSb,A.pK)
 w(A.hL,[B.aSc,B.b2R,B.b2S,B.b2T])
 w(A.fG,[B.aSd,B.b2U,B.b2V])
 x(B.SA,A.lB)
 x(B.SB,A.kN)})()
 A.jI(b.typeUniverse,JSON.parse('{"SA":{"R":[],"c":[]},"ze":{"R":[],"c":[]},"SB":{"a_":["SA"]}}'))
 var y=(function rtii(){var x=A.V
-return{F:x("h1"),x:x("z<f>"),u:x("z<c>"),o:x("ba<lL>"),k:x("dq"),y:x("iS"),z:x("m6"),q:x("Z<f>"),r:x("p3"),v:x("~")}})();(function constants(){D.RL=new A.kD("My teams",null)
-D.YD=new A.a5(16,6,12,6)
-D.YH=new A.a5(16,8,16,40)
-D.aig=new A.kj("Make a new team",null,null)
-D.aik=new A.kj("Join a team",null,null)
-D.aui=new A.Z("teams-screen",y.q)
-D.auH=new A.Z("create-team",y.q)
-D.avf=new A.Z("new-team-name",y.q)
-D.az9=new B.SA(null)})()};
-(a=>{a["UEf69Iem6PBfxtn7EaVdaJa8uaQ="]=a.current})($__dart_deferred_initializers__);
+return{F:x("h1"),x:x("z<f>"),u:x("z<c>"),o:x("ba<lL>"),k:x("dq"),y:x("iS"),z:x("m6"),q:x("Z<f>"),r:x("p2"),v:x("~")}})();(function constants(){D.RM=new A.kD("My teams",null)
+D.YE=new A.a5(16,6,12,6)
+D.YI=new A.a5(16,8,16,40)
+D.aih=new A.kj("Make a new team",null,null)
+D.ail=new A.kj("Join a team",null,null)
+D.auj=new A.Z("teams-screen",y.q)
+D.auJ=new A.Z("create-team",y.q)
+D.avh=new A.Z("new-team-name",y.q)
+D.azb=new B.SA(null)})()};
+(a=>{a["dY/JqixVJFV5j5qzzcHtZW4O120="]=a.current})($__dart_deferred_initializers__);

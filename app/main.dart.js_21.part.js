@@ -1,7 +1,7 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,B={
-boP(d,e){return new B.Cs(e,d,"inviteCodeProvider",null,null,null,!0)},
-Cs:function Cs(d,e,f,g,h,i,j){var _=this
+boQ(d,e){return new B.Ct(e,d,"inviteCodeProvider",null,null,null,!0)},
+Ct:function Ct(d,e,f,g,h,i,j){var _=this
 _.r=d
 _.w=e
 _.b=f
@@ -9,79 +9,79 @@ _.c=g
 _.d=h
 _.e=i
 _.f=j},
-a1U:function a1U(d,e,f,g,h){var _=this
+a1V:function a1V(d,e,f,g,h){var _=this
 _.b=d
 _.c=e
 _.d=f
 _.e=g
 _.f=h},
-ag_:function ag_(){},
 ag0:function ag0(){},
 ag1:function ag1(){},
-bvq(d,e,f){var x=null
-return A.rR(x,x,!0,x,new B.bfe(f,e),d,x,!0,y.f)},
-bfe:function bfe(d,e){this.a=d
+ag2:function ag2(){},
+bvr(d,e,f){var x=null
+return A.rR(x,x,!0,x,new B.bff(f,e),d,x,!0,y.f)},
+bff:function bff(d,e){this.a=d
 this.b=e},
-bfc:function bfc(d,e){this.a=d
+bfd:function bfd(d,e){this.a=d
 this.b=e},
-bfd:function bfd(d){this.a=d}},D,E
+bfe:function bfe(d){this.a=d}},D,E
 J=c[1]
 A=c[0]
 C=c[2]
 B=a.updateHolder(c[17],B)
 D=c[40]
 E=c[27]
-B.Cs.prototype={
+B.Ct.prototype={
 j(d){return"inviteCodeProvider("+A.j(this.w)+")"},
 em(d){return A.nK(d,y.g)},
 dX(d){var x=A.ad(this.w)
-return d.ap($.jP(),y.a).aOz(x)},
+return d.ap($.jP(),y.a).aOA(x)},
 k(d,e){if(e==null)return!1
-return e instanceof B.Cs&&J.d(e.w,this.w)},
+return e instanceof B.Ct&&J.d(e.w,this.w)},
 gu(d){return J.L(this.w)}}
-B.a1U.prototype={
-$1(d){return new B.Cs(this,d,"inviteCodeProvider",null,null,null,!0)},
+B.a1V.prototype={
+$1(d){return new B.Ct(this,d,"inviteCodeProvider",null,null,null,!0)},
 j(d){return"inviteCodeProvider"}}
-B.ag_.prototype={}
 B.ag0.prototype={}
 B.ag1.prototype={}
+B.ag2.prototype={}
 var z=a.updateTypes([])
-B.bfe.prototype={
+B.bff.prototype={
 $1(d){var x,w,v,u=null,t=A.y(d),s=this.a,r=s==null
 s=A.S(r?"New invite code":s+" removed",u,u,u,u,u,u,u,u,u)
 x=A.S(r?"The old code no longer works. Share this one with anyone still joining.":"The invite code has changed. Share the new one with anyone still joining.",u,u,u,u,u,u,u,u,u)
 w=this.b
 v=t.ok.e
 r=y.e
-v=A.aI(A.b([x,C.aX,A.bip(w,D.avx,u,v==null?u:v.a9f(t.ax.b,C.N,6),C.aw)],r),C.a2,u,C.i,C.ad,0,C.t)
-return A.rY(A.b([A.ed(D.aqL,u,u,u,new B.bfc(w,d),u,u),A.h5(E.PV,u,new B.bfd(d),u)],r),u,u,v,u,s)},
+v=A.aI(A.b([x,C.aX,A.biq(w,D.avz,u,v==null?u:v.a9f(t.ax.b,C.N,6),C.aw)],r),C.a2,u,C.i,C.ab,0,C.t)
+return A.rY(A.b([A.ed(D.aqM,u,u,u,new B.bfd(w,d),u,u),A.h5(E.PW,u,new B.bfe(d),u)],r),u,u,v,u,s)},
 $S:60}
-B.bfc.prototype={
+B.bfd.prototype={
 $0(){var x=0,w=A.r(y.f),v=this,u
 var $async$$0=A.n(function(d,e){if(d===1)return A.o(e,w)
 for(;;)switch(x){case 0:x=2
-return A.i(A.wv(new A.pK(v.a)),$async$$0)
+return A.i(A.wv(new A.pJ(v.a)),$async$$0)
 case 2:u=v.b
-if(u.e!=null)A.cL(u,!1).fe()
+if(u.e!=null)A.cM(u,!1).fe()
 return A.p(null,w)}})
 return A.q($async$$0,w)},
 $S:7}
-B.bfd.prototype={
-$0(){return A.cL(this.a,!1).fe()},
+B.bfe.prototype={
+$0(){return A.cM(this.a,!1).fe()},
 $S:0};(function inheritance(){var x=a.mixin,w=a.inherit,v=a.inheritMany
-w(B.ag0,A.d7)
-w(B.ag1,B.ag0)
-w(B.Cs,B.ag1)
-w(B.ag_,A.pg)
-w(B.a1U,B.ag_)
-w(B.bfe,A.fG)
-v(A.hL,[B.bfc,B.bfd])
-x(B.ag_,A.jN)
-x(B.ag0,A.ch)
-x(B.ag1,A.jO)})()
-A.jI(b.typeUniverse,JSON.parse('{"Cs":{"d7":["ac<f?>","f?","f?/"],"ch":["f?"],"aY":["ac<f?>"],"cm":["ac<f?>"],"c2":[],"cD":["ac<f?>"],"bY":[],"ch.0":"f?","aY.0":"ac<f?>"},"a1U":{"eI":[],"c2":[],"jF":[],"bY":[]}}'))
-var y={e:A.V("z<c>"),a:A.V("iS"),g:A.V("f?"),f:A.V("~")};(function constants(){D.aqL=new A.bh("Copy code",null,null,null,null,null,null,null,null,null,null)
-D.avx=new A.Z("new-invite-code",A.V("Z<f>"))})();(function lazyInitializers(){var x=a.lazyFinal
-x($,"bZe","bg2",()=>{A.cx()
-return new B.a1U("inviteCodeProvider",null,null,null,!0)})})()};
-(a=>{a["4JV3m/3RZY89HcuMwWU7ZNiVFfY="]=a.current})($__dart_deferred_initializers__);
+w(B.ag1,A.d7)
+w(B.ag2,B.ag1)
+w(B.Ct,B.ag2)
+w(B.ag0,A.pf)
+w(B.a1V,B.ag0)
+w(B.bff,A.fG)
+v(A.hL,[B.bfd,B.bfe])
+x(B.ag0,A.jN)
+x(B.ag1,A.ch)
+x(B.ag2,A.jO)})()
+A.jI(b.typeUniverse,JSON.parse('{"Ct":{"d7":["ac<f?>","f?","f?/"],"ch":["f?"],"b_":["ac<f?>"],"cm":["ac<f?>"],"c3":[],"cD":["ac<f?>"],"bY":[],"ch.0":"f?","b_.0":"ac<f?>"},"a1V":{"eI":[],"c3":[],"jF":[],"bY":[]}}'))
+var y={e:A.V("z<c>"),a:A.V("iS"),g:A.V("f?"),f:A.V("~")};(function constants(){D.aqM=new A.bh("Copy code",null,null,null,null,null,null,null,null,null,null)
+D.avz=new A.Z("new-invite-code",A.V("Z<f>"))})();(function lazyInitializers(){var x=a.lazyFinal
+x($,"bZg","bg3",()=>{A.cx()
+return new B.a1V("inviteCodeProvider",null,null,null,!0)})})()};
+(a=>{a["HJv7zBWLP6B82Q3dTMzjk9vNaek="]=a.current})($__dart_deferred_initializers__);
