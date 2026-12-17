@@ -1,117 +1,87 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,B={
-bF1(){return new B.xS(null)},
-xS:function xS(d){this.a=d},
-aEZ:function aEZ(){},
-aEY:function aEY(d){this.a=d},
-aEX:function aEX(d,e,f,g,h,i){var _=this
-_.a=d
-_.b=e
-_.c=f
-_.d=g
-_.e=h
-_.f=i},
-aEW:function aEW(d,e,f,g){var _=this
-_.a=d
-_.b=e
-_.c=f
-_.d=g},
-aEV:function aEV(d,e){this.a=d
+brZ(d,e){return new B.CU(e,d,"inviteCodeProvider",null,null,null,!0)},
+CU:function CU(d,e,f,g,h,i,j){var _=this
+_.r=d
+_.w=e
+_.b=f
+_.c=g
+_.d=h
+_.e=i
+_.f=j},
+a2R:function a2R(d,e,f,g,h){var _=this
+_.b=d
+_.c=e
+_.d=f
+_.e=g
+_.f=h},
+ah7:function ah7(){},
+ah8:function ah8(){},
+ah9:function ah9(){},
+byx(d,e,f){var x=null
+return A.o1(x,x,!0,x,new B.bi6(f,e),d,x,!0,y.f)},
+bi6:function bi6(d,e){this.a=d
 this.b=e},
-aET:function aET(d){this.a=d},
-aEU:function aEU(d){this.a=d}},D,E
+bi4:function bi4(d,e){this.a=d
+this.b=e},
+bi5:function bi5(d){this.a=d}},D,E
 J=c[1]
 A=c[0]
 C=c[2]
-B=a.updateHolder(c[12],B)
-D=c[35]
-E=c[17]
-B.xS.prototype={
-cU(d,e){var x=e.ap($.nO(),y.k),w=x.a,v=e.ap(A.uE(w.b,$.lw()),y.z),u=A.y(d)
-return A.fj(A.mC(null,!0,D.RO),A.bgx(v,new B.aEX(this,x,u.ax,w,d,e),new B.aEY(d),new B.aEZ()),null,D.avI)},
-tY(d,e,f){return this.aCJ(d,e,f)},
-aCJ(d,e,f){var x=0,w=A.r(y.v),v,u=2,t=[],s,r,q,p,o,n,m
-var $async$tY=A.n(function(g,h){if(g===1){t.push(h)
-x=u}for(;;)switch(x){case 0:o=f.c
-n=o==null?f.b:o
-x=3
-return A.i(A.rR(null,null,!0,null,new B.aEV(n,f),d,null,!0,y.e),$async$tY)
-case 3:if(h!==!0||d.e==null){x=1
-break}x=4
-return A.i(A.Hn(d,"Remove "+A.j(n)+" from the team?","No, go back","Yes, remove "+A.j(n)),$async$tY)
-case 4:if(!h||d.e==null){x=1
-break}s=e.b0($.nO(),y.k).a.b
-u=6
-x=9
-return A.i(e.b0($.jP(),y.x).aSV(s,f.a),$async$tY)
-case 9:r=h
-e.e9($.lw())
-e.e9($.bg3())
-A.bkA(e)
-x=d.e!=null?10:11
-break
-case 10:x=12
-return A.i(E.bvr(d,r,n),$async$tY)
-case 12:case 11:u=2
-x=8
-break
-case 6:u=5
-m=t.pop()
-q=A.U(m)
-if(d.e!=null)A.iD(d,A.jL(d,q))
-x=8
-break
-case 5:x=2
-break
-case 8:case 1:return A.p(v,w)
-case 2:return A.o(t.at(-1),w)}})
-return A.q($async$tY,w)}}
+B=a.updateHolder(c[17],B)
+D=c[39]
+E=c[27]
+B.CU.prototype={
+j(d){return"inviteCodeProvider("+A.k(this.w)+")"},
+eG(d){return A.o2(d,y.g)},
+ee(d){var x=A.a8(this.w)
+return d.ah($.k_(),y.a).aRV(x)},
+k(d,e){if(e==null)return!1
+return e instanceof B.CU&&J.d(e.w,this.w)},
+gt(d){return J.L(this.w)}}
+B.a2R.prototype={
+$1(d){return new B.CU(this,d,"inviteCodeProvider",null,null,null,!0)},
+j(d){return"inviteCodeProvider"}}
+B.ah7.prototype={}
+B.ah8.prototype={}
+B.ah9.prototype={}
 var z=a.updateTypes([])
-B.aEZ.prototype={
-$0(){return C.eq},
-$S:312}
-B.aEY.prototype={
-$2(d,e){var x=null
-return A.dz(A.S(A.jL(this.a,d),x,x,x,x,x,x,x,x,x),x,x)},
-$S:313}
-B.aEX.prototype={
-$1(a0){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i=this,h=null,g=i.b.c,f=g?"You made this team, so you can remove people who should no longer see the board.":"Only the person who made the team can remove people.",e=i.c,d=e.rx
-f=A.b([A.S(f,h,h,h,h,h,A.bq(h,h,d==null?e.k3:d,h,h,h,h,h,h,h,h,h,h,h,h,h,h,!0,h,h,h,h,h,h,h,h),h,h,h),C.U],y.u)
-for(d=J.at(a0),x=i.d.c,w=y.q,v=e.p2,u=e.k2,e=e.fy,t=i.a,s=i.e,r=i.f,q=v==null;d.p();){p=d.gJ()
-o=q?u:v
-n=new A.aS(18,18)
-m=p.a
-l=p.c
-l=A.S(l==null?"--":l,h,h,h,h,h,C.k5,h,h,h)
-k=m===x
-j=p.b
-j=A.S(k?j+" (you)":j,h,h,h,h,h,h,h,h,h)
-k=g&&!k?A.ed(C.tF,new A.Z("remove-"+m,w),h,h,new B.aEW(t,s,r,p),h,A.uW(h,h,h,h,h,h,h,h,h,h,h,e,h,h,h,h,h,h,h,h,h,h,h,h,h,h)):h
-f.push(new A.ay(C.ew,new A.xH(A.CG(D.Yj,new A.Z("member-"+m,w),new A.LF(p,44,h),h,h,j,l,k),C.aC,!1,0,o,h,h,h,h,!0,C.r,C.E,new A.cy(n,n,n,n),h),h))}return A.k7(f,h,h,C.wG,h,h,!1)},
-$S:967}
-B.aEW.prototype={
-$0(){var x=this
-x.a.tY(x.b,x.c,x.d)
-return null},
-$S:0}
-B.aEV.prototype={
-$1(d){var x=null,w=this.a,v=A.S("Remove "+w+"?",x,x,x,x,x,x,x,x,x)
-w=A.S(w+" ("+this.b.b+") will no longer see the board. Their leave and training come off the board.\n\nThe invite code also changes, so they cannot join again with the old one.",x,x,x,x,x,x,x,x,x)
-return A.rY(A.b([A.ed(C.tE,x,x,x,new B.aET(d),x,x),A.h5(C.tF,D.avg,new B.aEU(d),A.lL(A.y(d).ax.fy,x,x,x,A.y(d).ax.go,x,x,x,x,x))],y.u),x,x,w,x,v)},
-$S:60}
-B.aET.prototype={
-$0(){return A.cM(this.a,!1).es(!1)},
-$S:0}
-B.aEU.prototype={
-$0(){return A.cM(this.a,!1).es(!0)},
-$S:0};(function inheritance(){var x=a.inherit,w=a.inheritMany
-x(B.xS,A.mO)
-w(A.hL,[B.aEZ,B.aEW,B.aET,B.aEU])
-x(B.aEY,A.pK)
-w(A.fG,[B.aEX,B.aEV])})()
-A.jI(b.typeUniverse,JSON.parse('{"xS":{"R":[],"c":[]}}'))
-var y={z:A.V("ac<v<dK>>"),u:A.V("z<c>"),k:A.V("dq"),x:A.V("iS"),q:A.V("Z<f>"),e:A.V("w"),v:A.V("~")};(function constants(){D.RO=new A.kE("People in this team",null)
-D.Yj=new A.a5(12,6,8,6)
-D.avg=new A.Z("confirm-remove-member",y.q)
-D.avI=new A.Z("members-screen",y.q)})()};
-(a=>{a["Mb33yPR2t14fREItebrAyi0SFmA="]=a.current})($__dart_deferred_initializers__);
+B.bi6.prototype={
+$1(d){var x,w,v,u=null,t=A.w(d),s=this.a,r=s==null
+s=A.N(r?"New invite code":s+" removed",u,u,u,u,u,u,u,u,u)
+x=A.N(r?"The old code no longer works. Share this one with anyone still joining.":"The invite code has changed. Share the new one with anyone still joining.",u,u,u,u,u,u,u,u,u)
+w=this.b
+v=t.ok.e
+r=y.e
+v=A.ay(A.b([x,C.aF,A.bls(w,D.ax3,u,v==null?u:v.ab1(t.ax.b,C.O,6),C.at)],r),C.S,u,C.i,C.a8,0,C.p)
+return A.pK(A.b([A.dW(D.arX,u,u,u,new B.bi4(w,d),u,u),A.fj(E.QC,u,new B.bi5(d),u)],r),u,u,v,u,s)},
+$S:53}
+B.bi4.prototype={
+$0(){var x=0,w=A.r(y.f),v=this,u
+var $async$$0=A.n(function(d,e){if(d===1)return A.o(e,w)
+for(;;)switch(x){case 0:x=2
+return A.j(A.wQ(new A.q4(v.a)),$async$$0)
+case 2:u=v.b
+if(u.e!=null)A.co(u,!1).fn()
+return A.p(null,w)}})
+return A.q($async$$0,w)},
+$S:7}
+B.bi5.prototype={
+$0(){return A.co(this.a,!1).fn()},
+$S:0};(function inheritance(){var x=a.mixin,w=a.inherit,v=a.inheritMany
+w(B.ah8,A.da)
+w(B.ah9,B.ah8)
+w(B.CU,B.ah9)
+w(B.ah7,A.wl)
+w(B.a2R,B.ah7)
+w(B.bi6,A.fL)
+v(A.hT,[B.bi4,B.bi5])
+x(B.ah7,A.ju)
+x(B.ah8,A.cn)
+x(B.ah9,A.jZ)})()
+A.jV(b.typeUniverse,JSON.parse('{"CU":{"da":["ad<f?>","f?","f?/"],"cn":["f?"],"b3":["ad<f?>"],"cs":["ad<f?>"],"bN":[],"cK":["ad<f?>"],"bT":[],"cn.0":"f?","b3.0":"ad<f?>"},"a2R":{"dR":[],"bN":[],"iM":[],"bT":[]}}'))
+var y={e:A.W("z<c>"),a:A.W("j3"),g:A.W("f?"),f:A.W("~")};(function constants(){D.arX=new A.bg("Copy code",null,null,null,null,null,null,null,null,null,null)
+D.ax3=new A.U("new-invite-code",A.W("U<f>"))})();(function lazyInitializers(){var x=a.lazyFinal
+x($,"c1C","biT",()=>{A.cC()
+return new B.a2R("inviteCodeProvider",null,null,null,!0)})})()};
+(a=>{a["5p3qtoSLqe0sZDX1TEsyk4WcB2A="]=a.current})($__dart_deferred_initializers__);

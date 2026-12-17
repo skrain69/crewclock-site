@@ -1,8 +1,8 @@
 {
   "android": {
-    "version": "0.3.15",
-    "build": 18,
-    "sha256": "600b2d909c6ff53bacc58b143715974201645a2418ac1e53e7bb2b6e4421de33",
-    "size": 22244124
+    "version": "0.4.0",
+    "build": 19,
+    "sha256": "d475ad327a65c8be634013a43d2f488db918160a025735aa7a858e7e695a49de",
+    "size": 22506936
   }
 }
