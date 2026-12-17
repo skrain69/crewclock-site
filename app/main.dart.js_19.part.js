@@ -1,57 +1,57 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,B={
-bId(){return new B.yi(null)},
-yi:function yi(d){this.a=d},
-aGn:function aGn(){},
-aGm:function aGm(d){this.a=d},
-aGl:function aGl(d,e,f,g,h,i){var _=this
+bIP(){return new B.ym(null)},
+ym:function ym(d){this.a=d},
+aGz:function aGz(){},
+aGy:function aGy(d){this.a=d},
+aGx:function aGx(d,e,f,g,h,i){var _=this
 _.a=d
 _.b=e
 _.c=f
 _.d=g
 _.e=h
 _.f=i},
-aGk:function aGk(d,e,f,g){var _=this
+aGw:function aGw(d,e,f,g){var _=this
 _.a=d
 _.b=e
 _.c=f
 _.d=g},
-aGj:function aGj(d,e){this.a=d
+aGv:function aGv(d,e){this.a=d
 this.b=e},
-aGh:function aGh(d){this.a=d},
-aGi:function aGi(d){this.a=d}},D,E
+aGt:function aGt(d){this.a=d},
+aGu:function aGu(d){this.a=d}},D,E
 J=c[1]
 A=c[0]
 C=c[2]
 B=a.updateHolder(c[12],B)
 D=c[34]
 E=c[17]
-B.yi.prototype={
-d9(d,e){var x=e.ah($.o4(),y.k),w=x.a,v=e.ah(A.uY(w.b,$.lG()),y.z),u=A.w(d)
-return A.eL(A.k4(null,!0,D.Sx),A.bjm(v,new B.aGl(this,x,u.ax,w,d,e),new B.aGm(d),new B.aGn()),null,D.axb)},
-us(d,e,f){return this.aFQ(d,e,f)},
-aFQ(d,e,f){var x=0,w=A.r(y.v),v,u=2,t=[],s,r,q,p,o,n,m
-var $async$us=A.n(function(g,h){if(g===1){t.push(h)
+B.ym.prototype={
+de(d,e){var x=e.am($.o7(),y.k),w=x.a,v=e.am(A.v1(w.b,$.lJ()),y.z),u=A.w(d)
+return A.eL(A.k5(null,!0,D.Sw),A.bjF(v,new B.aGx(this,x,u.ax,w,d,e),new B.aGy(d),new B.aGz()),null,D.axa)},
+uv(d,e,f){return this.aG_(d,e,f)},
+aG_(d,e,f){var x=0,w=A.t(y.v),v,u=2,t=[],s,r,q,p,o,n,m
+var $async$uv=A.n(function(g,h){if(g===1){t.push(h)
 x=u}for(;;)switch(x){case 0:o=f.c
 n=o==null?f.b:o
 x=3
-return A.j(A.o1(null,null,!0,null,new B.aGj(n,f),d,null,!0,y.e),$async$us)
+return A.j(A.o3(null,null,!0,null,new B.aGv(n,f),d,null,!0,y.e),$async$uv)
 case 3:if(h!==!0||d.e==null){x=1
 break}x=4
-return A.j(A.HS(d,"Remove "+A.k(n)+" from the team?","No, go back","Yes, remove "+A.k(n)),$async$us)
+return A.j(A.HY(d,"Remove "+A.k(n)+" from the team?","No, go back","Yes, remove "+A.k(n)),$async$uv)
 case 4:if(!h||d.e==null){x=1
-break}s=e.aP($.o4(),y.k).a.b
+break}s=e.aN($.o7(),y.k).a.b
 u=6
 x=9
-return A.j(e.aP($.k_(),y.x).aWl(s,f.a),$async$us)
+return A.j(e.aN($.k0(),y.x).aWu(s,f.a),$async$uv)
 case 9:r=h
-e.e6($.lG())
-e.e6($.biT())
-A.bnH(e)
+e.eh($.lJ())
+e.eh($.bjb())
+A.bo6(e)
 x=d.e!=null?10:11
 break
 case 10:x=12
-return A.j(E.byx(d,r,n),$async$us)
+return A.j(E.bz6(d,r,n),$async$uv)
 case 12:case 11:u=2
 x=8
 break
@@ -63,55 +63,55 @@ x=8
 break
 case 5:x=2
 break
-case 8:case 1:return A.p(v,w)
-case 2:return A.o(t.at(-1),w)}})
-return A.q($async$us,w)}}
+case 8:case 1:return A.q(v,w)
+case 2:return A.p(t.at(-1),w)}})
+return A.r($async$uv,w)}}
 var z=a.updateTypes([])
-B.aGn.prototype={
+B.aGz.prototype={
 $0(){return C.dE},
 $S:321}
-B.aGm.prototype={
+B.aGy.prototype={
 $2(d,e){var x=null
 return A.dw(A.N(A.h5(this.a,d),x,x,x,x,x,x,x,x,x),x,x)},
 $S:322}
-B.aGl.prototype={
+B.aGx.prototype={
 $1(a0){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i=this,h=null,g=i.b.c,f=g?"You made this team, so you can remove people who should no longer see the board.":"Only the person who made the team can remove people.",e=i.c,d=e.rx
 f=A.b([A.N(f,h,h,h,h,h,A.bo(h,h,d==null?e.k3:d,h,h,h,h,h,h,h,h,h,h,h,h,h,h,!0,h,h,h,h,h,h,h,h),h,h,h),C.V],y.u)
-for(d=J.as(a0),x=i.d.c,w=y.q,v=e.p2,u=e.k2,e=e.fy,t=i.a,s=i.e,r=i.f,q=v==null;d.p();){p=d.gJ()
+for(d=J.at(a0),x=i.d.c,w=y.q,v=e.p2,u=e.k2,e=e.fy,t=i.a,s=i.e,r=i.f,q=v==null;d.p();){p=d.gJ()
 o=q?u:v
 n=new A.aX(18,18)
 m=p.a
 l=p.c
-l=A.N(l==null?"--":l,h,h,h,h,h,C.kt,h,h,h)
+l=A.N(l==null?"--":l,h,h,h,h,h,C.od,h,h,h)
 k=m===x
 j=p.b
 j=A.N(k?j+" (you)":j,h,h,h,h,h,h,h,h,h)
-k=g&&!k?A.dW(C.u7,new A.U("remove-"+m,w),h,h,new B.aGk(t,s,r,p),h,A.p0(h,h,h,h,h,h,h,h,h,h,h,e,h,h,h,h,h,h,h,h,h,h,h,h,h,h)):h
-f.push(new A.ak(C.ee,new A.y7(A.D6(D.Z9,new A.U("member-"+m,w),new A.Mb(p,44,h),h,h,j,l,k),C.aw,!1,0,o,h,h,h,h,!0,C.q,C.A,new A.cD(n,n,n,n),h),h))}return A.iA(f,h,h,C.lJ,h,h,!1)},
+k=g&&!k?A.dW(C.u8,new A.U("remove-"+m,w),h,h,new B.aGw(t,s,r,p),h,A.p3(h,h,h,h,h,h,h,h,h,h,h,e,h,h,h,h,h,h,h,h,h,h,h,h,h,h)):h
+f.push(new A.ak(C.ee,new A.yb(A.Db(D.Z9,new A.U("member-"+m,w),new A.Mh(p,44,h),h,h,j,l,k),C.aw,!1,0,o,h,h,h,h,!0,C.q,C.A,new A.cD(n,n,n,n),h),h))}return A.iB(f,h,h,C.lG,h,h,!1)},
 $S:996}
-B.aGk.prototype={
+B.aGw.prototype={
 $0(){var x=this
-x.a.us(x.b,x.c,x.d)
+x.a.uv(x.b,x.c,x.d)
 return null},
 $S:0}
-B.aGj.prototype={
+B.aGv.prototype={
 $1(d){var x=null,w=this.a,v=A.N("Remove "+w+"?",x,x,x,x,x,x,x,x,x)
 w=A.N(w+" ("+this.b.b+") will no longer see the board. Their leave and training come off the board.\n\nThe invite code also changes, so they cannot join again with the old one.",x,x,x,x,x,x,x,x,x)
-return A.pK(A.b([A.dW(C.od,x,x,x,new B.aGh(d),x,x),A.fj(C.u7,D.awH,new B.aGi(d),A.lV(A.w(d).ax.fy,x,x,x,A.w(d).ax.go,x,x,x,x,x))],y.u),x,x,w,x,v)},
-$S:53}
-B.aGh.prototype={
-$0(){return A.co(this.a,!1).e1(!1)},
+return A.pO(A.b([A.dW(C.oe,x,x,x,new B.aGt(d),x,x),A.fj(C.u8,D.awG,new B.aGu(d),A.lY(A.w(d).ax.fy,x,x,x,A.w(d).ax.go,x,x,x,x,x))],y.u),x,x,w,x,v)},
+$S:50}
+B.aGt.prototype={
+$0(){return A.co(this.a,!1).e2(!1)},
 $S:0}
-B.aGi.prototype={
-$0(){return A.co(this.a,!1).e1(!0)},
+B.aGu.prototype={
+$0(){return A.co(this.a,!1).e2(!0)},
 $S:0};(function inheritance(){var x=a.inherit,w=a.inheritMany
-x(B.yi,A.n3)
-w(A.hT,[B.aGn,B.aGk,B.aGh,B.aGi])
-x(B.aGm,A.q5)
-w(A.fL,[B.aGl,B.aGj])})()
-A.jV(b.typeUniverse,JSON.parse('{"yi":{"Q":[],"c":[]}}'))
-var y={z:A.W("ad<u<dP>>"),u:A.W("z<c>"),k:A.W("dx"),x:A.W("j3"),q:A.W("U<f>"),e:A.W("x"),v:A.W("~")};(function constants(){D.Sx=new A.iT("People in this team",null)
-D.Z9=new A.a3(12,6,8,6)
-D.awH=new A.U("confirm-remove-member",y.q)
-D.axb=new A.U("members-screen",y.q)})()};
-(a=>{a["vhLSkI5bNUEWuSQOwZaB1sS4p9Y="]=a.current})($__dart_deferred_initializers__);
+x(B.ym,A.n4)
+w(A.hU,[B.aGz,B.aGw,B.aGt,B.aGu])
+x(B.aGy,A.q9)
+w(A.fL,[B.aGx,B.aGv])})()
+A.jW(b.typeUniverse,JSON.parse('{"ym":{"Q":[],"c":[]}}'))
+var y={z:A.W("ae<v<dP>>"),u:A.W("z<c>"),k:A.W("dx"),x:A.W("j4"),q:A.W("U<f>"),e:A.W("x"),v:A.W("~")};(function constants(){D.Sw=new A.iU("People in this team",null)
+D.Z9=new A.a4(12,6,8,6)
+D.awG=new A.U("confirm-remove-member",y.q)
+D.axa=new A.U("members-screen",y.q)})()};
+(a=>{a["RBSC2eJAS8SXFjbqhKOVuAw/feE="]=a.current})($__dart_deferred_initializers__);
